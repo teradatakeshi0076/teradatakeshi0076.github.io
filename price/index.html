@@ -16,7 +16,7 @@
 :root{
   --paper:#f7f7f5; --paper-2:#eeeeeb; --ink:#151515; --sub:#6b6a66; --line:#e2e2de; --line-2:#d9d9d4;
   --night:#0b0b0b; --night-ink:#f1efea; --night-sub:#9a9891; --night-line:#262626; --warm:#f3e6cf;
-  --accent:#1f3fbf; --accent-l:#eef1fb;
+  --accent:#8a6a3c; --accent-l:#f0efec;
   --serif:"Shippori Mincho","Hiragino Mincho ProN",serif;
   --sans:"Noto Sans JP","Hiragino Sans",sans-serif;
   --gut:clamp(20px,5vw,64px); --max:1080px; --ease:cubic-bezier(.2,.7,.2,1);
@@ -184,6 +184,196 @@ ul.dot li::before{content:"";position:absolute;left:2px;top:.8em;width:4px;heigh
 footer{background:var(--night);color:var(--night-sub);font-size:12px;padding:22px 0 calc(90px + env(safe-area-inset-bottom));border-top:1px solid var(--night-line)}
 .float{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:45;background:var(--ink);color:var(--paper);box-shadow:0 12px 34px rgba(0,0,0,.28);white-space:nowrap}
 @media (min-width:760px){.float{display:none}footer{padding-bottom:22px}}
+
+/* ===== polish layer ===== */
+::selection{background:var(--ink);color:var(--paper)}
+body::after{content:"";position:fixed;inset:-50%;z-index:60;pointer-events:none;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grain 1.2s steps(4) infinite}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}100%{transform:translate(0,0)}}
+.nav a.link{transition:opacity .2s}.nav a.link:hover{opacity:1}
+
+/* buttons */
+.btn{transition:transform .25s var(--ease),opacity .2s,box-shadow .3s,background .3s;box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 1px 2px rgba(0,0,0,.12);overflow:hidden;isolation:isolate}
+.btn:not(.float){position:relative}
+.btn::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.22) 50%,transparent 70%);transform:translateX(-120%);transition:transform .9s var(--ease);pointer-events:none}
+.btn:hover{opacity:1;transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 10px 24px -10px rgba(0,0,0,.45)}
+.btn:hover::after{transform:translateX(120%)}
+.top .btn,.cta .btn,.res .btn{box-shadow:inset 0 -1px 0 rgba(0,0,0,.08),0 0 0 1px rgba(255,255,255,.06),0 10px 30px -12px rgba(243,230,207,.35)}
+.top .btn::after,.cta .btn::after,.res .btn::after{background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.7) 50%,transparent 70%)}
+.btn.ghost{box-shadow:none}
+.cta .btn.ghost{border-color:#3a3a3a}
+.cta .btn.ghost:hover{border-color:var(--night-sub)}
+.float{border:1px solid rgba(255,255,255,.08);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 14px 36px rgba(0,0,0,.32)}
+
+/* hero */
+.hero{isolation:isolate;padding:clamp(56px,9vw,112px) 0 clamp(48px,7vw,84px)}
+.hero::before{z-index:-2;background:radial-gradient(120% 80% at 92% -10%,rgba(243,230,207,.16),transparent 55%),radial-gradient(80% 60% at 0% 110%,rgba(255,255,255,.05),transparent 60%)}
+.hero::after{content:"";position:absolute;z-index:-1;top:-40%;left:-30%;width:60%;height:180%;pointer-events:none;
+  background:linear-gradient(100deg,transparent 35%,rgba(243,230,207,.07) 50%,transparent 65%);transform:translateX(-40%) rotate(8deg);animation:beam 9s ease-in-out infinite alternate}
+@keyframes beam{to{transform:translateX(220%) rotate(8deg)}}
+.eyebrow{display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor;opacity:.7}
+.hero h1{margin-top:18px;letter-spacing:.06em}
+.hero p{margin-top:20px;line-height:2}
+.hero .hp{margin-top:30px;gap:0;border-top:1px solid #222;width:fit-content;max-width:100%}
+.hero .hp span{flex:0 0 auto;padding:16px 28px 0 0;display:flex;align-items:baseline;flex-wrap:wrap;gap:0 2px;letter-spacing:.06em}
+.hero .hp b{font-size:clamp(30px,7vw,38px);margin:0 4px 0 10px;background:linear-gradient(180deg,#fff,#d8d2c6);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (min-width:600px){.hero .hp span + span{padding-left:24px;border-left:1px solid #222}}
+@media (max-width:599px){.hero .hp{width:100%}.hero .hp span{flex:1 1 100%}.hero .hp span + span{border-top:1px solid #1c1c1c;margin-top:14px}}
+.hero .wrap > *{animation:heroin 1.1s var(--ease) both}
+.hero .wrap > :nth-child(2){animation-delay:.12s}.hero .wrap > :nth-child(3){animation-delay:.26s}.hero .wrap > :nth-child(4){animation-delay:.4s}
+@keyframes heroin{from{opacity:0;transform:translateY(14px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+
+/* headings */
+.h2{position:relative;padding-top:18px}
+.h2::before{content:"";position:absolute;left:0;top:0;width:32px;height:1px;background:var(--ink);opacity:.55}
+.sub{line-height:1.9}
+
+/* plans */
+.plans{gap:16px;margin-top:30px}
+.plan{border-radius:16px;padding:28px 24px 24px;box-shadow:0 1px 0 rgba(0,0,0,.02),0 18px 40px -28px rgba(0,0,0,.25);transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+@media (hover:hover){.plan:hover{transform:translateY(-3px);box-shadow:0 1px 0 rgba(0,0,0,.02),0 28px 50px -30px rgba(0,0,0,.35)}}
+.plan h3{font-size:23px}
+.plan .for{margin-top:8px}
+.price{margin:18px 0 12px;padding-top:14px;gap:6px}
+.price div{font-size:12.5px;letter-spacing:.06em}
+.price b{font-size:28px;letter-spacing:.01em;line-height:1.3}
+.plan summary{transition:opacity .2s}
+.plan summary:hover{opacity:.7}
+.dl{border-top:1px dashed var(--line);margin-top:auto;padding-top:14px}
+.plan details + .dl{margin-top:12px}
+.plan.rec{border:1px solid #2a2a2a;color:var(--night-ink);
+  background:radial-gradient(120% 70% at 100% 0%,rgba(243,230,207,.16),transparent 55%),radial-gradient(90% 60% at 0% 100%,rgba(255,255,255,.05),transparent 60%),var(--night);
+  box-shadow:0 30px 60px -30px rgba(0,0,0,.55),0 0 0 1px rgba(243,230,207,.08) inset}
+.plan.rec .for,.plan.rec .price div,.plan.rec .dl{color:var(--night-sub)}
+.plan.rec .price{border-top-color:#2a2a2a}
+.plan.rec .dl{border-top-color:#2a2a2a}
+.plan.rec .price b{color:var(--night-ink)}
+.plan.rec summary{color:var(--warm)}
+.plan.rec ul.ck li::before{border-color:var(--warm)}
+.plan.rec .no{background:rgba(255,255,255,.06);color:var(--night-sub)}
+.badge{background:linear-gradient(180deg,#fbf3e4,var(--warm));color:var(--ink);top:-12px;left:22px;padding:3px 14px;box-shadow:0 6px 18px -6px rgba(243,230,207,.6)}
+.note{border-radius:10px;padding:16px 18px;line-height:1.9}
+
+/* quiz */
+.quiz{border-radius:18px;box-shadow:0 30px 60px -40px rgba(0,0,0,.3)}
+.q{margin-top:28px}
+.q .qt{letter-spacing:.05em;line-height:1.7}
+.q .qt span{font-family:var(--serif)}
+.ch label,.opts label{transition:border-color .25s,box-shadow .25s,transform .25s var(--ease),background .25s}
+@media (hover:hover){.ch label:hover,.opts label:hover{border-color:#bdbdb7}}
+.ch label:active,.opts label:active{transform:scale(.985)}
+.ch label:has(input:checked),.opts label:has(input:checked){border-color:var(--ink);box-shadow:0 0 0 1px var(--ink),0 10px 24px -16px rgba(0,0,0,.45)}
+.res{position:relative;overflow:hidden;isolation:isolate;border-radius:16px;padding:28px 22px 24px;
+  background:radial-gradient(110% 70% at 100% 0%,rgba(243,230,207,.17),transparent 55%),var(--night);box-shadow:0 30px 60px -30px rgba(0,0,0,.6);animation:resin .7s var(--ease) both}
+.res::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(100deg,transparent 35%,rgba(243,230,207,.10) 50%,transparent 65%);transform:translateX(-100%);animation:sweep 1.6s .15s var(--ease) both}
+@keyframes sweep{to{transform:translateX(100%)}}
+@keyframes resin{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:none}}
+.res > *{animation:heroin .8s var(--ease) both}
+.res > :nth-child(2){animation-delay:.06s}.res > :nth-child(3){animation-delay:.12s}.res > :nth-child(4){animation-delay:.18s}.res > :nth-child(n+5){animation-delay:.24s}
+.res .lbl{display:flex;align-items:center;gap:10px}
+.res .lbl::before{content:"";width:20px;height:1px;background:var(--warm);opacity:.8}
+.res .pn{font-size:30px;margin-top:6px;background:linear-gradient(180deg,#fff,#d8d2c6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.res .why{margin-top:6px;line-height:1.85}
+.res table{margin-top:18px}
+.res td{padding:9px 0;border-bottom-color:#232323}
+.res tr.tot td{border-top:1px solid rgba(243,230,207,.35);padding-top:16px;vertical-align:baseline}
+.res tr.tot td:last-child{font-size:32px;color:var(--warm);letter-spacing:.01em}
+.res .gift{border:1px solid rgba(243,230,207,.18);border-radius:10px;padding:12px 14px;line-height:1.85}
+.res .btn{margin-top:20px;height:50px}
+.res.empty{background:repeating-linear-gradient(135deg,transparent 0 10px,rgba(0,0,0,.018) 10px 11px),var(--paper-2);border:1px dashed var(--line-2);box-shadow:none;padding:24px 20px;animation:none}
+.res.empty::before{display:none}
+
+/* why */
+.wy{padding-top:18px}
+.wy .n{font-family:var(--serif);font-size:15px;color:var(--ink);opacity:.45;letter-spacing:.1em}
+.wy h3{margin-top:2px}
+.quote{padding-left:18px;border-left:1px solid var(--ink);margin-top:26px}
+.whys{gap:20px 36px;margin-top:30px}
+
+/* accordions */
+.acc summary{transition:opacity .2s}
+@media (hover:hover){.acc summary:hover .pm{border-color:var(--ink)}}
+.pm{transition:background .3s,border-color .3s}
+.acc details[open] .body{animation:heroin .6s var(--ease) both}
+.pick{border-radius:14px;padding:18px 20px}
+.giftbox{border:1px solid var(--ink);border-radius:16px;padding:22px 22px 20px;position:relative;overflow:hidden;box-shadow:0 24px 50px -34px rgba(0,0,0,.4)}
+.giftbox::after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(138,106,60,.10),transparent 70%);pointer-events:none}
+
+/* cta */
+.cta{position:relative;overflow:hidden;isolation:isolate}
+.cta::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(70% 60% at 50% 0%,rgba(243,230,207,.13),transparent 65%)}
+.cta h2{line-height:1.7}
+.cta .mail{text-underline-offset:4px;text-decoration-color:#444;transition:color .2s}
+.cta .mail:hover{color:var(--night-ink)}
+
+/* scroll reveal (JS adds .rv only when motion is allowed) */
+.rv{opacity:0;transform:translateY(22px);transition:opacity 1s ease,transform 1.1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.plan.rv.in{transition:opacity 1s ease,transform 1.1s var(--ease),box-shadow .5s var(--ease)}
+
+@media (max-width:640px){
+  .plan{padding:26px 20px 22px}
+  .price b{font-size:27px}
+  .res{padding:26px 18px 22px}
+  .res .pn{font-size:28px}
+  .res tr.tot td:last-child{font-size:28px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  body::after,.hero::after,.hero .wrap > *,.res,.res > *,.res::before,.acc details[open] .body{animation:none}
+  .res::before{display:none}
+  .rv{opacity:1;transform:none;transition:none}
+  .btn::after{display:none}
+  .plan,.btn{transition:none}
+}
+.ulink{color:var(--warm);text-decoration:underline;text-underline-offset:3px}
+.mailnote{font-size:11.5px;color:var(--night-sub);margin-top:8px}
+
+/* --- reel wall (real works) --- */
+.hgrid{position:relative;display:grid;gap:34px}
+@media (min-width:900px){.hgrid{grid-template-columns:1.15fr .85fr;align-items:center;gap:56px}}
+.wall{position:relative;display:flex;justify-content:center;align-items:flex-start;gap:12px;padding-bottom:34px}
+.ph{position:relative;width:31%;max-width:168px;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 26px 60px -18px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.08);transform:translateY(var(--y,0));transition:transform .6s var(--ease)}
+.ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 62%,rgba(0,0,0,.6));pointer-events:none}
+.ph figcaption{position:absolute;left:8px;bottom:7px;z-index:1;font-size:10px;letter-spacing:.08em;color:rgba(255,255,255,.88)}
+.ph.a{--y:22px}.ph.b{--y:0px;z-index:1}.ph.c{--y:34px}
+.wall:hover .ph.a{--y:14px}.wall:hover .ph.c{--y:26px}
+.wcap{position:absolute;left:0;right:0;bottom:0;text-align:center;font-size:11.5px;letter-spacing:.1em;color:var(--night-sub)}
+.wcap i{font-style:normal;color:var(--warm);margin-left:10px}
+@media (min-width:900px){.ph{max-width:190px}.ph.b{transform:translateY(-10px)}}
+/* --- samples inside accordion --- */
+.acc .body.has{display:grid;grid-template-columns:92px 1fr;gap:16px;align-items:start}
+.sample{position:relative;width:92px;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#000;box-shadow:0 12px 28px -12px rgba(0,0,0,.5)}
+.sample video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sample figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px 6px 6px;font-size:9.5px;line-height:1.45;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.acc .body.has .up{margin-top:0}
+/* --- quiz chips --- */
+.qsm{display:block;font-weight:400;color:var(--sub);font-size:12px;margin:2px 0 0 32px}
+.opts label{position:relative}
+.opts label em{font-style:normal;margin-left:auto;padding-left:6px;font-size:11.5px;color:var(--accent);font-weight:700;white-space:nowrap}
+@media (max-width:600px){
+  .opts{display:flex;flex-wrap:wrap;gap:8px}
+  .opts label{flex:0 0 auto;border-radius:999px;padding:8px 14px 8px 12px;align-items:center;gap:6px}
+  .opts label small{display:none}
+  .opts input{margin-top:0}
+}
+/* floating button appears after hero */
+.float{transition:transform .5s var(--ease),opacity .4s}
+.float:not(.show){transform:translate(-50%,170%);opacity:0}
+
+/* hero fit with reel wall */
+.wall{padding-bottom:58px}
+@media (min-width:900px){
+  .hgrid{grid-template-columns:1.3fr .7fr;gap:40px}
+  .hero h1{font-size:clamp(34px,3.3vw,44px)}
+  .hero .hp{flex-wrap:nowrap}
+  .hero .hp b{font-size:34px}
+  .ph{max-width:200px}
+  .wall{gap:14px}
+}
 </style>
 </head>
 <body>
@@ -202,18 +392,25 @@ footer{background:var(--night);color:var(--night-sub);font-size:12px;padding:22p
 
 <main>
 <section class="hero">
-  <div class="wrap">
+  <div class="wrap hgrid"><div class="hcopy">
     <div class="eyebrow">PRICE｜リール・企業PV 動画編集</div>
     <h1><span class="nb">制作会社ほどの</span><span class="nb">予算はない。</span><br><span class="nb">でも、伝わる動画に</span><span class="nb">したい方へ。</span></h1>
-    <p>映像制作会社に企業PVを頼むと、1本で5万〜50万円ほどが目安です。その「予算」と「伝わる動画」のあいだを埋める料金でお受けしています。</p>
+    <p>映像制作会社に企業PVを頼むと、1本で5万〜50万円ほどが目安です。撮影済みの動画をお送りいただき、編集を個人ならではの料金でお受けします。迷ったら<a href="#check" class="ulink">3つの質問</a>で、合うプランと金額がわかります。</p>
     <div class="hp"><span>リール（〜60秒）<b>3,000</b>円〜</span><span>企業PV（60〜120秒）<b>12,000</b>円〜</span></div>
+  </div>
+  <a class="wall" href="../#works" aria-label="作品集を見る">
+    <figure class="ph a"><video muted loop playsinline preload="none" poster="../clips/-GYIwfv-Rl8.jpg" data-src="../clips/-GYIwfv-Rl8.mp4"></video><figcaption>モーション</figcaption></figure>
+    <figure class="ph b"><video muted loop playsinline preload="none" poster="../clips/swvdBrBjS6M-thumb.jpg" data-src="../clips/swvdBrBjS6M.mp4"></video><figcaption>3D×モーション</figcaption></figure>
+    <figure class="ph c"><video muted loop playsinline preload="none" poster="../clips/1qhzuGPzdlg.jpg" data-src="../clips/1qhzuGPzdlg.mp4"></video><figcaption>アニメーション</figcaption></figure>
+    <span class="wcap">すべて当方の制作です<i>作品集を見る →</i></span>
+  </a>
   </div>
 </section>
 
 <section class="s" id="plans">
   <div class="wrap">
     <h2 class="h2">3つのプラン</h2>
-    <p class="sub">1本あたり・税別。撮影は含みません（素材をご支給ください）。違いは「構成を誰が決めるか」です。</p>
+    <p class="sub">1本あたり・税別。撮影は含みません（撮った動画をお送りください）。選ぶポイントは「何をどの順番で見せるか」を自分で決めるか、おまかせするかです。</p>
     <div class="plans">
       <div class="plan">
         <h3>カット編集</h3>
@@ -223,7 +420,7 @@ footer{background:var(--night);color:var(--night-sub);font-size:12px;padding:22p
           <ul class="ck"><li>不要部分のカット・つなぎ</li><li>テロップ（標準デザイン）</li><li>明るさ・音量の基本調整</li></ul>
           <div class="no">含まれないもの：BGM、文字の動き、3D、光のエフェクト、図解アニメ、イラスト</div>
         </details>
-        <div class="dl">確認用動画のお届け：リール2日／企業PV 3営業日<br>無料修正：1回</div>
+        <div class="dl">最初の仕上がり：リール2日／企業PV 3日<br>無料修正：1回</div>
       </div>
       <div class="plan">
         <h3>見やすく仕上げ</h3>
@@ -233,7 +430,7 @@ footer{background:var(--night);color:var(--night-sub);font-size:12px;padding:22p
           <ul class="ck"><li>カット編集の内容すべて</li><li>強調テロップ</li><li>BGM・効果音の選定</li><li>テンポを意識したカット</li><li>色味の補正</li></ul>
           <div class="no">含まれないもの：構成のご提案、文字の動き、場面転換の演出、3D、光のエフェクト、図解アニメ、イラスト</div>
         </details>
-        <div class="dl">確認用動画のお届け：リール3日／企業PV 4営業日<br>無料修正：2回</div>
+        <div class="dl">最初の仕上がり：リール3日／企業PV 4日<br>無料修正：2回</div>
       </div>
       <div class="plan rec">
         <span class="badge">おすすめ</span>
@@ -244,7 +441,7 @@ footer{background:var(--night);color:var(--night-sub);font-size:12px;padding:22p
           <ul class="ck"><li>見やすく仕上げの内容すべて</li><li>素材をもとにした構成のご提案</li><li>冒頭の掴みの設計</li><li>動きのある文字演出</li><li>場面転換の演出</li><li>ロゴ・写真・図の挿入</li><li>ブランドカラーに合わせた色調整</li></ul>
           <div class="no">含まれないもの：3D、光のエフェクト、図解アニメ、イラスト、アニメーション、オリジナル楽曲</div>
         </details>
-        <div class="dl">確認用動画のお届け：リール4日／企業PV 5〜7営業日<br>無料修正：2回</div>
+        <div class="dl">最初の仕上がり：リール4日／企業PV 5〜7日<br>無料修正：2回</div>
       </div>
     </div>
     <div class="note">プランは<b>「編集」の料金</b>です。3D・光のエフェクト・図解アニメ・イラストなどは、必要なものだけ<a href="#options" style="text-decoration:underline">オプション</a>で追加できます。</div>
@@ -272,7 +469,7 @@ footer{background:var(--night);color:var(--night-sub);font-size:12px;padding:22p
         </div>
       </div>
       <div class="q">
-        <div class="qt"><span>3</span>足したいものはありますか？<small style="font-weight:400;color:var(--sub);margin-left:6px">いくつでも・なしでもOK</small></div>
+        <div class="qt"><span>3</span>足したいものはありますか？<small class="qsm">いくつでも・なしでもOK</small></div>
         <div class="opts" id="opts"></div>
       </div>
       <div class="res empty" id="res">質問1と2を選ぶと、ここに結果が表示されます。</div>
@@ -284,7 +481,6 @@ footer{background:var(--night);color:var(--night-sub);font-size:12px;padding:22p
   <div class="wrap">
     <h2 class="h2">選ばれる理由</h2>
     <p class="quote">「制作会社に頼むほどの予算はない。<br>でも、切ってつなぐだけでは物足りない」</p>
-    <p>そんな方のために、制作会社並みの対応範囲を、個人ならではの価格でお受けしています。</p>
     <div class="whys">
       <div class="wy"><div class="n">01</div><h3>制作会社並みの範囲を、個人の価格で</h3><p>台本から3D・光の演出、イラスト、アニメーション、音楽まで。必要なものだけ選べて、1本から頼めます。</p></div>
       <div class="wy"><div class="n">02</div><h3>編集者と直接やり取りできる</h3><p>営業担当やディレクターを挟まないので、伝言で意図がずれず、そのぶんの費用もかかりません。</p></div>
@@ -297,20 +493,20 @@ footer{background:var(--night);color:var(--night-sub);font-size:12px;padding:22p
 <section class="s alt" id="tech">
   <div class="wrap">
     <h2 class="h2">足すと、動画はこう変わる</h2>
-    <p class="sub">それぞれの技術で、動画の価値がどう上がるか。気になるものをタップしてください。</p>
+    <p class="sub">どれも、必要なときだけ追加するオプションです。気になるものをタップすると、動画の価値がどう上がるかがわかります。</p>
     <div class="acc">
       <details><summary><span class="t">モーショングラフィックス<small>図解・アイコン・数字・グラフに動きをつける</small></span><span class="pr">5,000円〜</span><span class="pm"></span></summary>
-        <div class="body"><div class="up"><b>価値が上がるポイント</b><br>言葉だけでは伝わりにくいサービスの仕組みや実績の数字が、数秒で理解しやすくなります。</div><div class="fit">向いている動画：サービス説明、料金や実績の紹介、採用動画</div></div></details>
+        <div class="body has"><figure class="sample"><video muted loop playsinline preload="none" poster="../clips/myFZDLKI1Mg.jpg" data-src="../clips/myFZDLKI1Mg.mp4"></video><figcaption>実例<br>図解と実写の解説リール</figcaption></figure><div><div class="up"><b>価値が上がるポイント</b><br>言葉だけでは伝わりにくいサービスの仕組みや実績の数字が、数秒で理解しやすくなります。</div><div class="fit">向いている動画：サービス説明、料金や実績の紹介、採用動画</div></div></div></details>
       <details><summary><span class="t">3D演出<span class="new">NEW</span><small>文字・ロゴ・商品を立体にして、奥行きのある動きで見せる</small></span><span class="pr">8,000円〜</span><span class="pm"></span></summary>
-        <div class="body"><div class="up"><b>価値が上がるポイント</b><br>平面の映像の中で高級感と迫力が出て、流し見されやすいSNSでも目に留まりやすくなります。商品の形や質感も伝わります。</div><div class="fit">向いている動画：ブランドCM、新商品紹介、オープン告知</div></div></details>
+        <div class="body has"><figure class="sample"><video muted loop playsinline preload="none" poster="../clips/swvdBrBjS6M-thumb.jpg" data-src="../clips/swvdBrBjS6M.mp4"></video><figcaption>実例<br>漢方アロマの3Dリール</figcaption></figure><div><div class="up"><b>価値が上がるポイント</b><br>平面の映像の中で高級感と迫力が出て、流し見されやすいSNSでも目に留まりやすくなります。商品の形や質感も伝わります。</div><div class="fit">向いている動画：ブランドCM、新商品紹介、オープン告知</div></div></div></details>
       <details><summary><span class="t">光のエフェクト<span class="new">NEW</span><small>光が走る・きらめく・やわらかく光る</small></span><span class="pr">3,000円〜</span><span class="pm"></span></summary>
-        <div class="body"><div class="up"><b>価値が上がるポイント</b><br>見てほしいポイントに自然と目線を集められます。華やかさや上質感を足したいときにも効果的です。</div><div class="fit">向いている動画：美容・ブライダル・高級商材、キャンペーン告知</div></div></details>
+        <div class="body has"><figure class="sample"><video muted loop playsinline preload="none" poster="../clips/swvdBrBjS6M-thumb.jpg" data-src="../clips/swvdBrBjS6M.mp4"></video><figcaption>実例<br>光の線で通り道を見せる演出</figcaption></figure><div><div class="up"><b>価値が上がるポイント</b><br>見てほしいポイントに自然と目線を集められます。華やかさや上質感を足したいときにも効果的です。</div><div class="fit">向いている動画：美容・ブライダル・高級商材、キャンペーン告知</div></div></div></details>
       <details><summary><span class="t">ロゴアニメーション<small>会社やお店のロゴが動いて登場する数秒の演出</small></span><span class="pr">5,000円〜</span><span class="pm"></span></summary>
         <div class="body"><div class="up"><b>価値が上がるポイント</b><br>動画の最初や最後に毎回入れることで名前を覚えてもらいやすくなり、シリーズ動画の「顔」になります。</div><div class="fit">向いている動画：企業PV、YouTube・SNSのシリーズ</div></div></details>
       <details><summary><span class="t">イラスト・キャラクター<small>説明用のイラスト、オリジナルキャラクター</small></span><span class="pr">3,000円〜</span><span class="pm"></span></summary>
-        <div class="body"><div class="up"><b>価値が上がるポイント</b><br>写真がない場面や顔出しできない内容も表現でき、親しみやすさが出ます。キャラクターは繰り返し使える資産になります。</div><div class="fit">向いている動画：解説動画、SNSのシリーズ、店舗紹介</div></div></details>
+        <div class="body has"><figure class="sample"><video muted loop playsinline preload="none" poster="../clips/kogao-reel-thumb.jpg" data-src="../clips/kogao-reel.mp4"></video><figcaption>実例<br>頭蓋骨の立体イラストの解説リール</figcaption></figure><div><div class="up"><b>価値が上がるポイント</b><br>写真がない場面や顔出しできない内容も表現でき、親しみやすさが出ます。キャラクターは繰り返し使える資産になります。</div><div class="fit">向いている動画：解説動画、SNSのシリーズ、店舗紹介</div></div></div></details>
       <details><summary><span class="t">アニメーション動画<small>キャラクターが動くアニメ、MV風の映像</small></span><span class="pr">30,000円〜</span><span class="pm"></span></summary>
-        <div class="body"><div class="up"><b>価値が上がるポイント</b><br>実写では撮れない場面をストーリーで見せられます。続きが気になる形にすれば、シリーズでファンづくりにもつながります。</div><div class="fit">向いている動画：企業SNSのシリーズ企画、ブランドの世界観づくり</div></div></details>
+        <div class="body has"><figure class="sample"><video muted loop playsinline preload="none" poster="../clips/1qhzuGPzdlg.jpg" data-src="../clips/1qhzuGPzdlg.mp4"></video><figcaption>実例<br>キャラクターアニメ</figcaption></figure><div><div class="up"><b>価値が上がるポイント</b><br>実写では撮れない場面をストーリーで見せられます。続きが気になる形にすれば、シリーズでファンづくりにもつながります。</div><div class="fit">向いている動画：企業SNSのシリーズ企画、ブランドの世界観づくり</div></div></div></details>
       <details><summary><span class="t">オリジナル楽曲<small>動画の雰囲気に合わせたオリジナル曲</small></span><span class="pr">10,000円〜</span><span class="pm"></span></summary>
         <div class="body"><div class="up"><b>価値が上がるポイント</b><br>他の動画と曲がかぶらず、世界観が統一されます。同じ曲を使い続ければ、耳でも覚えてもらえます。</div><div class="fit">向いている動画：ブランドCM、シリーズ動画</div></div></details>
       <details><summary><span class="t">ナレーション<small>内容を声で伝える読み上げ</small></span><span class="pr">3,000円〜</span><span class="pm"></span></summary>
@@ -331,7 +527,7 @@ footer{background:var(--night);color:var(--night-sub);font-size:12px;padding:22p
     <div class="giftbox">
       <span class="tg">初回特典</span>
       <h3>初めてのご依頼は、お好きなオプションを1つ無料でお付けします</h3>
-      <p>ご依頼プランの料金と同じ金額まで（上限10,000円）。例：リールなら、カット編集は3,000円まで、見やすく仕上げは5,000円まで、構成おまかせは9,000円まで（3D文字・ロゴ演出も無料）。<br>対象外：オリジナル楽曲・アニメーション動画・3Dオブジェクト演出</p>
+      <p>無料になるのは、ご依頼プランの料金と同じ金額まで（上限10,000円）のオプション1つです。例：リールの構成おまかせ（9,000円）なら、3D文字・ロゴ演出（8,000円）も無料。企業PVはどのプランでも10,000円までが対象です。<br>対象外：オリジナル楽曲・アニメーション動画・3Dオブジェクト演出</p>
     </div>
     <div class="acc">
       <details><summary><span class="t">オプション料金の一覧<small>グラフィック・音・企画・対応</small></span><span class="pm"></span></summary>
@@ -361,7 +557,7 @@ footer{background:var(--night);color:var(--night-sub);font-size:12px;padding:22p
       <details><summary><span class="t">お約束・ご注意</span><span class="pm"></span></summary>
         <div class="body">
           <div class="olh">お約束</div>
-          <ul class="dot"><li>ご連絡は24時間以内にお返事します</li><li>仕上がりの予定日をご依頼時にお伝えします</li><li>修正はタイムコード付きでご指示いただければ、往復を最小限にします</li><li>編集者本人が最初から最後まで担当します</li></ul>
+          <ul class="dot"><li>ご連絡は24時間以内にお返事します</li><li>仕上がりの予定日をご依頼時にお伝えします</li><li>修正は「何秒あたりを、どう直したいか」を書いて送っていただければ、やり取りを少なくできます</li><li>編集者本人が最初から最後まで担当します</li></ul>
           <div class="olh">ご注意</div>
           <ul class="dot"><li>カット編集・見やすく仕上げで「構成のご提案・文字の動き・場面転換」をご希望の場合は、構成おまかせへの変更となります</li><li>3D・光のエフェクトなどの制作オプションは、どのプランにも追加できます。3D・アニメーションを付ける場合は、BGMや色味も整う「見やすく仕上げ」以上がおすすめです</li><li>構成の大幅な変更は、修正回数とは別にお見積もりいたします</li><li>BGM・素材は商用利用可能なものを使用します</li></ul>
         </div></details>
@@ -380,12 +576,13 @@ footer{background:var(--night);color:var(--night-sub);font-size:12px;padding:22p
 <section class="cta" id="contact">
   <div class="wrap">
     <h2>まずは、作りたい動画を<br>お聞かせください。</h2>
-    <p>お見積もりやご相談は無料です。24時間以内にお返事します。</p>
+    <p>ご相談・お見積もりは無料、24時間以内にお返事します。プランが決まっていなくても、あいまいなイメージのままで大丈夫です。</p>
     <div class="row">
       <a class="btn js-mail" href="#">メールで相談する</a>
       <a class="btn ghost" href="../#works">作品を見る</a>
     </div>
     <a class="mail js-mail" href="#">terada0076@gmail.com</a>
+    <p class="mailnote">ボタンでメールが開かない場合は、上のアドレスへ直接お送りください。</p>
   </div>
 </section>
 </main>
@@ -412,7 +609,7 @@ const OPTS=[
   {id:"thumb",n:"サムネイル作成",d:"",p:2000}];
 const yen=v=>v.toLocaleString("ja-JP")+"円";
 const box=document.getElementById("opts");
-box.innerHTML=OPTS.map(o=>`<label><input type="checkbox" value="${o.id}"><span>${o.n}${o.d?`<small>${o.d}</small>`:""}</span></label>`).join("");
+box.innerHTML=OPTS.map(o=>`<label><input type="checkbox" value="${o.id}"><span>${o.n}${o.d?`<small>${o.d}</small>`:""}</span><em>＋${typeof o.p==="object"?o.p.reel.toLocaleString("ja-JP"):o.p.toLocaleString("ja-JP")}円〜</em></label>`).join("");
 const res=document.getElementById("res");
 let lastBody="";
 function calc(){
@@ -430,7 +627,7 @@ function calc(){
   if(pk==="cut"&&sel.some(o=>["3d","3dobj","anime"].includes(o.id)))warn=`<p class="fine">3D・アニメーションを付ける場合は、BGMや色味も整う「見やすく仕上げ」以上がおすすめです。</p>`;
   res.className="res";
   res.innerHTML=`<div class="lbl">あなたにおすすめのプラン</div><div class="pn">${P.name}</div><div class="why">${P.why}</div>
-  <table><tr><td>${P.name}・${lenTxt}</td><td>${yen(base)}</td></tr>
+  <table><tr><td>${P.name}（${len==="reel"?"リール":"企業PV"}）</td><td>${yen(base)}</td></tr>
   ${rows.map(r=>`<tr><td>${r.n}</td><td>${yen(r.p)}〜</td></tr>`).join("")}
   <tr class="tot"><td>目安の合計（税別）</td><td>${yen(sub)}${rows.length?"〜":""}</td></tr></table>
   ${elig?`<div class="gift">初回のご依頼なら、${elig.n}（${yen(elig.p)}分）が無料になり、<b>${yen(sub-elig.p)}${rows.length>1?"〜":""}</b>になります。</div>`:`<div class="gift">初回のご依頼は、オプションを1つ無料でお付けします（${yen(cap)}まで）。</div>`}
@@ -446,6 +643,38 @@ function setMail(){
 }
 document.querySelector(".quiz").addEventListener("change",calc);
 setMail();
+// reveal on scroll (motion allowed only)
+(()=>{
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+  const els=document.querySelectorAll('section.s .h2,section.s .sub,section.s .quote,.plan,.note,.quiz,.wy,.acc,.pick,.giftbox,.cta .wrap > *');
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+  els.forEach(el=>{
+    const sib=el.parentElement?[...el.parentElement.children].filter(c=>c.matches('.plan,.wy')):[];
+    const i=sib.indexOf(el);
+    if(i>0&&innerWidth>=760)el.style.transitionDelay=Math.min(i,3)*90+'ms';
+    el.classList.add('rv');io.observe(el);
+  });
+  addEventListener('beforeprint',()=>els.forEach(e=>e.classList.add('in')));
+})();
+
+// play real clips only while on screen
+(()=>{
+  const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const vids=[...document.querySelectorAll('video[data-src]')];
+  const load=v=>{if(!v.src)v.src=v.dataset.src};
+  if(red||!('IntersectionObserver' in window))return;
+  const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting&&v.offsetParent){load(v);v.play().catch(()=>{})}else v.pause()}),{threshold:.25});
+  vids.forEach(v=>io.observe(v));
+  document.querySelectorAll('.acc details').forEach(d=>d.addEventListener('toggle',()=>{const v=d.querySelector('video[data-src]');if(v&&d.open){load(v);v.play().catch(()=>{})}}));
+})();
+(()=>{
+  const f=document.querySelector('.float'),h=document.querySelector('.hero'),c=document.querySelector('#contact');const r=document.querySelector('#res');let atRes=false;
+  if(!f||!('IntersectionObserver' in window)){f&&f.classList.add('show');return}
+  let pastHero=false,atCta=false;const upd=()=>f.classList.toggle('show',pastHero&&!atCta&&!atRes);
+  new IntersectionObserver(([e])=>{atRes=e.isIntersecting&&!r.classList.contains('empty');upd()},{threshold:.3}).observe(r);
+  new IntersectionObserver(([e])=>{pastHero=!e.isIntersecting;upd()}).observe(h);
+  new IntersectionObserver(([e])=>{atCta=e.isIntersecting;upd()}).observe(c);
+})();
 </script>
 </body>
 </html>
