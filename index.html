@@ -386,6 +386,7 @@ dialog[open] .pl{animation:fadein .5s var(--ease)}
   .thumb img{transition:none}
   .scrollcue::after{animation:none}
 }
+.nav a.link.pr{display:inline;opacity:.85}
 </style>
 </head>
 <body>
@@ -398,6 +399,7 @@ dialog[open] .pl{animation:fadein .5s var(--ease)}
       <a class="link" href="#works">作品</a>
       <a class="link" href="#cases">事例の裏側</a>
       <a class="link" href="#faq">よくある質問</a>
+      <a class="link pr" href="price/">料金</a>
       <a class="btn sm js-mail" href="#contact">相談する</a>
     </nav>
   </div>
@@ -610,6 +612,7 @@ dialog[open] .pl{animation:fadein .5s var(--ease)}
       <p>お見積もりやご相談は、メールでお気軽にどうぞ。24時間以内にお返事します。</p>
       <div class="row">
         <a class="btn js-mail" href="#">メールで相談する</a>
+        <a class="btn" href="price/" style="background:transparent;color:inherit;border:1px solid currentColor">料金を見る</a>
         <a class="mail js-mail" href="#">terada0076@gmail.com</a>
       </div>
     </div>
@@ -693,7 +696,7 @@ const faqs=[
  ["編集以外に、どこまでお願いできますか？","台本・構成づくり、モーショングラフィックス、イラスト・キャラクター、アニメーション、オリジナル楽曲・ナレーション、SNS用の漫画まで、まとめてお任せいただけます。"],
  ["急ぎでも間に合いますか？","特急（基本料金の30%増し）なら、最短で翌日にお届けします。通常は、リールで2〜4日、企業PVで3〜7営業日が目安です。","日数は、プランと内容によって変わります。"],
  ["修正は何回までできますか？","無料の修正は、ライトプランで1回、スタンダード・プレミアムで2回です。それ以上は、リール1,500円、企業PV5,000円で追加できます。"],
- ["料金はどのくらいですか？","リール（〜60秒）は3,000円から、企業PV（60〜120秒）は12,000円からです。初めてのご依頼では、お好きなオプションを1つ無料でお付けします。","表示価格は税別です。初回無料のオプションは10,000円相当までで、オリジナル楽曲・アニメーション動画は対象外です。"],
+ ["料金はどのくらいですか？","リール（〜60秒）は3,000円から、企業PV（60〜120秒）は12,000円からです。初めてのご依頼では、お好きなオプションを1つ無料でお付けします。","表示価格は税別です。初回無料のオプションは、ご依頼プランの料金と同じ金額まで（上限10,000円）で、オリジナル楽曲・アニメーション動画・3Dオブジェクト演出は対象外です。詳しくは、ページ上部やいちばん下の「料金」からご覧ください。"],
  ["やり取りは、どなたとするのですか？","作る本人と直接やり取りします。ご連絡には24時間以内にお返事します。"]
 ];
 const qa=document.getElementById('qa');

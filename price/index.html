@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>料金｜寺田健志 映像制作</title>
+<meta name="description" content="リール3,000円から、企業PV12,000円から。制作会社ほどの予算はないけれど、伝わる動画にしたい方へ。3つの質問で、合うプランと目安の金額がわかります。">
+<meta property="og:title" content="料金｜寺田健志 映像制作">
+<meta property="og:description" content="リール3,000円から、企業PV12,000円から。3つの質問で、合うプランと目安の金額がわかります。">
+<meta property="og:image" content="https://img.youtube.com/vi/uXufWKkc0Q8/maxresdefault.jpg">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f7f5; --paper-2:#eeeeeb; --ink:#151515; --sub:#6b6a66; --line:#e2e2de; --line-2:#d9d9d4;
+  --night:#0b0b0b; --night-ink:#f1efea; --night-sub:#9a9891; --night-line:#262626; --warm:#f3e6cf;
+  --accent:#1f3fbf; --accent-l:#eef1fb;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN",serif;
+  --sans:"Noto Sans JP","Hiragino Sans",sans-serif;
+  --gut:clamp(20px,5vw,64px); --max:1080px; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--night)}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.85;letter-spacing:.04em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+.serif{font-family:var(--serif)}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--night) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--night-ink);border-bottom:1px solid var(--night-line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:.14em}
+.brand small{font-family:var(--sans);font-size:12px;font-weight:400;opacity:.6;margin-left:10px;letter-spacing:.08em}
+.nav{display:flex;align-items:center;gap:22px;font-size:13px}
+.nav a.link{opacity:.65}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 24px;border-radius:999px;background:var(--ink);color:var(--paper);font-size:14px;font-weight:500;letter-spacing:.08em;transition:opacity .2s,transform .2s}
+.btn:hover{opacity:.86}.btn:active{transform:scale(.97)}
+.btn.sm{height:38px;padding:0 18px;font-size:13px}
+.top .btn{background:var(--night-ink);color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line-2)}
+@media (max-width:640px){.nav a.link{display:none}}
+
+/* hero */
+.hero{background:var(--night);color:var(--night-ink);padding:clamp(40px,7vw,80px) 0 clamp(36px,6vw,64px);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 92% -10%,rgba(243,230,207,.14),transparent 55%);pointer-events:none}
+.eyebrow{font-size:12px;letter-spacing:.2em;color:var(--night-sub)}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(26px,6.4vw,46px);line-height:1.5;letter-spacing:.05em;margin-top:10px}
+.nb{display:inline-block}
+.hero p{margin-top:16px;color:#bdbab3;font-size:14px;max-width:34em}
+.hero .hp{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:13px;color:var(--night-sub)}
+.hero .hp b{font-family:var(--serif);font-size:26px;color:var(--night-ink);font-weight:600;margin:0 2px;letter-spacing:.02em}
+
+section.s{padding:clamp(48px,8vw,90px) 0}
+section.alt{background:#fff}
+.h2{font-family:var(--serif);font-weight:600;font-size:clamp(22px,4vw,32px);letter-spacing:.06em;line-height:1.5}
+.sub{color:var(--sub);font-size:13.5px;margin-top:8px;max-width:40em}
+
+/* plans */
+.note{margin-top:22px;background:var(--accent-l);border-left:3px solid var(--accent);border-radius:6px;padding:14px 16px;font-size:13.5px}
+.note b{color:var(--accent)}
+.plans{display:grid;gap:14px;margin-top:22px}
+@media (min-width:860px){.plans{grid-template-columns:repeat(3,1fr)}}
+.plan{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 20px;position:relative;display:flex;flex-direction:column}
+section.alt .plan{background:var(--paper)}
+.plan.rec{border:2px solid var(--ink)}
+.badge{position:absolute;top:-11px;left:18px;background:var(--ink);color:var(--paper);font-size:11px;font-weight:700;letter-spacing:.1em;border-radius:999px;padding:2px 12px}
+.plan h3{font-family:var(--serif);font-size:22px;font-weight:600;letter-spacing:.06em}
+.plan .for{font-size:13px;color:var(--sub);margin-top:4px;line-height:1.7}
+.price{margin:14px 0 10px;border-top:1px solid var(--line);padding-top:12px;display:grid;gap:4px}
+.price div{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;color:var(--sub)}
+.price b{font-family:var(--serif);font-size:24px;color:var(--ink);font-weight:600;letter-spacing:.02em}
+.price b small{font-family:var(--sans);font-size:12px;margin-left:2px}
+.plan details{margin-top:4px;font-size:13.5px}
+.plan summary{cursor:pointer;color:var(--accent);font-weight:500;font-size:13px;list-style:none;padding:6px 0}
+.plan summary::-webkit-details-marker{display:none}
+.plan summary::after{content:" ＋"}
+.plan details[open] summary::after{content:" －"}
+ul.ck{list-style:none;margin-top:4px}
+ul.ck li{padding-left:18px;position:relative;line-height:1.9}
+ul.ck li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:5px;border-left:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);transform:rotate(-45deg)}
+.no{margin-top:8px;background:var(--paper-2);border-radius:6px;padding:8px 10px;font-size:12.5px;color:var(--sub);line-height:1.7}
+section.alt .no{background:#fff}
+.dl{margin-top:auto;padding-top:12px;font-size:12px;color:var(--sub);line-height:1.7}
+
+/* quiz */
+.quiz{margin-top:24px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,4vw,30px)}
+.q{margin-top:22px}.q:first-child{margin-top:0}
+.q .qt{font-weight:700;font-size:15px}
+.q .qt span{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--paper);font-size:12px;margin-right:8px;vertical-align:1px}
+.ch{display:grid;gap:8px;margin-top:10px}
+@media (min-width:700px){.ch.c3{grid-template-columns:repeat(3,1fr)}.ch.c2{grid-template-columns:repeat(2,1fr)}}
+.ch label{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer;font-size:14px;line-height:1.6;transition:border-color .2s,background .2s}
+.ch label small{display:block;color:var(--sub);font-size:12px}
+.ch input{margin-top:4px;accent-color:var(--ink);flex:none;width:16px;height:16px}
+.ch label:has(input:checked){border-color:var(--ink);background:#fff;box-shadow:0 0 0 1px var(--ink)}
+.opts{display:grid;gap:8px;margin-top:10px;grid-template-columns:1fr 1fr}
+@media (min-width:700px){.opts{grid-template-columns:repeat(3,1fr)}}
+.opts label{display:flex;gap:8px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:13px;line-height:1.5}
+.opts label small{display:block;color:var(--sub);font-size:11.5px}
+.opts input{margin-top:3px;accent-color:var(--ink);flex:none}
+.opts label:has(input:checked){border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.res{margin-top:24px;background:var(--night);color:var(--night-ink);border-radius:12px;padding:22px 20px}
+.res .lbl{font-size:12px;letter-spacing:.14em;color:var(--night-sub)}
+.res .pn{font-family:var(--serif);font-size:26px;font-weight:600;margin-top:2px;letter-spacing:.06em}
+.res .why{font-size:13px;color:#bdbab3;margin-top:2px}
+.res table{width:100%;border-collapse:collapse;margin-top:14px;font-size:13.5px}
+.res td{padding:6px 0;border-bottom:1px solid var(--night-line)}
+.res td:last-child{text-align:right;white-space:nowrap}
+.res tr.tot td{border-bottom:0;padding-top:12px;font-weight:700}
+.res tr.tot td:last-child{font-family:var(--serif);font-size:28px}
+.res .gift{margin-top:10px;background:rgba(243,230,207,.12);border-radius:8px;padding:10px 12px;font-size:13px;color:var(--warm)}
+.res .fine{font-size:11.5px;color:var(--night-sub);margin-top:10px;line-height:1.7}
+.res .btn{margin-top:16px;background:var(--night-ink);color:var(--ink);width:100%}
+.res.empty{background:var(--paper-2);color:var(--sub);font-size:14px;text-align:center}
+
+/* why */
+.whys{display:grid;gap:12px;margin-top:24px}
+@media (min-width:760px){.whys{grid-template-columns:1fr 1fr}}
+.wy{border-top:1px solid var(--line-2);padding-top:14px}
+.wy .n{font-size:12px;color:var(--sub);letter-spacing:.12em}
+.wy h3{font-family:var(--serif);font-size:18px;font-weight:600;letter-spacing:.04em;line-height:1.6}
+.wy p{font-size:13.5px;color:#4d4c48;margin-top:4px}
+.quote{margin-top:22px;font-family:var(--serif);font-size:clamp(17px,2.6vw,21px);font-weight:600;line-height:1.7}
+.quote + p{font-size:13.5px;color:var(--sub);margin-top:6px}
+
+/* accordions */
+.acc{margin-top:22px;border-top:1px solid var(--line-2)}
+.acc details{border-bottom:1px solid var(--line-2)}
+.acc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 0}
+.acc summary::-webkit-details-marker{display:none}
+.acc .t{font-family:var(--serif);font-weight:600;font-size:17px;letter-spacing:.04em;line-height:1.5}
+.acc .t small{display:block;font-family:var(--sans);font-weight:400;font-size:12.5px;color:var(--sub);letter-spacing:.02em}
+.acc .pr{margin-left:auto;font-size:13px;font-weight:700;white-space:nowrap}
+.pm{flex:none;position:relative;width:30px;height:30px;border:1px solid #c9c3b8;border-radius:50%}
+.pm::before,.pm::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.5px;margin:-.75px 0 0 -5.5px;background:var(--ink);transition:transform .3s}
+.pm::after{transform:rotate(90deg)}
+details[open] > summary .pm{background:var(--ink);border-color:var(--ink)}
+details[open] > summary .pm::before,details[open] > summary .pm::after{background:var(--paper)}
+details[open] > summary .pm::after{transform:rotate(0)}
+.acc .body{padding:0 0 20px;font-size:14px;color:#3e3d3a}
+.acc .up{margin-top:8px;background:var(--accent-l);border-radius:8px;padding:10px 12px;font-size:13.5px}
+.acc .up b{color:var(--accent)}
+.acc .fit{margin-top:6px;font-size:12.5px;color:var(--sub)}
+.new{display:inline-block;font-family:var(--sans);font-size:10px;font-weight:700;color:#fff;background:var(--accent);border-radius:3px;padding:0 5px;margin-left:6px;vertical-align:3px;letter-spacing:.06em}
+.pick{margin-top:20px;font-size:13.5px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;line-height:2}
+.pick b{font-weight:700}
+
+/* option list */
+.ol{display:grid;grid-template-columns:1fr;column-gap:28px}
+@media (min-width:760px){.ol{grid-template-columns:1fr 1fr}}
+.oi{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:10px 0;font-size:14px}
+.oi b{white-space:nowrap}
+.oi small{font-size:11px;color:var(--sub);margin-left:4px}
+.olh{font-weight:700;font-size:13px;color:var(--sub);margin:18px 0 2px;letter-spacing:.08em}
+.giftbox{margin-top:22px;border:2px solid var(--ink);border-radius:12px;padding:16px 18px;background:#fff}
+.giftbox .tg{display:inline-block;background:var(--ink);color:var(--paper);font-size:12px;font-weight:700;border-radius:999px;padding:2px 12px;letter-spacing:.1em}
+.giftbox h3{font-family:var(--serif);font-size:19px;font-weight:600;margin-top:8px;line-height:1.6}
+.giftbox p{font-size:13px;color:var(--sub);margin-top:4px}
+.diffbox{margin-top:16px;background:var(--paper-2);border-radius:8px;padding:12px 14px;font-size:13px;line-height:1.9}
+table.cmp{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}
+table.cmp th,table.cmp td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+table.cmp th{font-size:12px;color:var(--sub);font-weight:500}
+table.cmp tr.me td{background:var(--accent-l);font-weight:700}
+.scroll{overflow-x:auto}
+.mx{min-width:560px}
+.mx td:not(:first-child),.mx th:not(:first-child){text-align:center}
+.y{font-weight:700}.o{color:var(--accent);font-weight:700}.n{color:#b5b3ad}
+ul.dot{list-style:none;font-size:14px}
+ul.dot li{padding-left:14px;position:relative;line-height:1.9;margin-top:4px}
+ul.dot li::before{content:"";position:absolute;left:2px;top:.8em;width:4px;height:4px;border-radius:50%;background:var(--ink)}
+.small{font-size:12px;color:var(--sub);margin-top:8px}
+
+/* cta */
+.cta{background:var(--night);color:var(--night-ink);padding:clamp(56px,9vw,100px) 0;text-align:center}
+.cta h2{font-family:var(--serif);font-weight:600;font-size:clamp(22px,4vw,32px);line-height:1.6;letter-spacing:.06em}
+.cta p{color:#bdbab3;font-size:14px;margin-top:10px}
+.cta .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px}
+.cta .btn{background:var(--night-ink);color:var(--ink)}
+.cta .btn.ghost{background:transparent;color:var(--night-ink);border-color:var(--night-line)}
+.cta .mail{display:block;margin-top:16px;font-size:13px;color:var(--night-sub);text-decoration:underline}
+footer{background:var(--night);color:var(--night-sub);font-size:12px;padding:22px 0 calc(90px + env(safe-area-inset-bottom));border-top:1px solid var(--night-line)}
+.float{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:45;background:var(--ink);color:var(--paper);box-shadow:0 12px 34px rgba(0,0,0,.28);white-space:nowrap}
+@media (min-width:760px){.float{display:none}footer{padding-bottom:22px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">寺田健志<small>映像制作</small></a>
+    <nav class="nav">
+      <a class="link" href="../#works">作品</a>
+      <a class="link" href="#check">プラン診断</a>
+      <a class="link" href="#options">オプション</a>
+      <a class="btn sm js-mail" href="#contact">相談する</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">PRICE｜リール・企業PV 動画編集</div>
+    <h1><span class="nb">制作会社ほどの</span><span class="nb">予算はない。</span><br><span class="nb">でも、伝わる動画に</span><span class="nb">したい方へ。</span></h1>
+    <p>映像制作会社に企業PVを頼むと、1本で5万〜50万円ほどが目安です。その「予算」と「伝わる動画」のあいだを埋める料金でお受けしています。</p>
+    <div class="hp"><span>リール（〜60秒）<b>3,000</b>円〜</span><span>企業PV（60〜120秒）<b>12,000</b>円〜</span></div>
+  </div>
+</section>
+
+<section class="s" id="plans">
+  <div class="wrap">
+    <h2 class="h2">3つのプラン</h2>
+    <p class="sub">1本あたり・税別。撮影は含みません（素材をご支給ください）。違いは「構成を誰が決めるか」です。</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>カット編集</h3>
+        <div class="for">素材の流れのまま、不要な部分を切って見やすく整えたい方に</div>
+        <div class="price"><div>リール（〜60秒）<b>3,000<small>円</small></b></div><div>企業PV（60〜120秒）<b>12,000<small>円</small></b></div></div>
+        <details><summary>含まれる内容を見る</summary>
+          <ul class="ck"><li>不要部分のカット・つなぎ</li><li>テロップ（標準デザイン）</li><li>明るさ・音量の基本調整</li></ul>
+          <div class="no">含まれないもの：BGM、文字の動き、3D、光のエフェクト、図解アニメ、イラスト</div>
+        </details>
+        <div class="dl">確認用動画のお届け：リール2日／企業PV 3営業日<br>無料修正：1回</div>
+      </div>
+      <div class="plan">
+        <h3>見やすく仕上げ</h3>
+        <div class="for">伝える流れは決まっていて、テンポよく印象的に見せたい方に</div>
+        <div class="price"><div>リール（〜60秒）<b>5,000<small>円</small></b></div><div>企業PV（60〜120秒）<b>25,000<small>円</small></b></div></div>
+        <details><summary>含まれる内容を見る</summary>
+          <ul class="ck"><li>カット編集の内容すべて</li><li>強調テロップ</li><li>BGM・効果音の選定</li><li>テンポを意識したカット</li><li>色味の補正</li></ul>
+          <div class="no">含まれないもの：構成のご提案、文字の動き、場面転換の演出、3D、光のエフェクト、図解アニメ、イラスト</div>
+        </details>
+        <div class="dl">確認用動画のお届け：リール3日／企業PV 4営業日<br>無料修正：2回</div>
+      </div>
+      <div class="plan rec">
+        <span class="badge">おすすめ</span>
+        <h3>構成おまかせ</h3>
+        <div class="for">何を伝えればいいかわからなくても、構成から丸投げOK</div>
+        <div class="price"><div>リール（〜60秒）<b>9,000<small>円</small></b></div><div>企業PV（60〜120秒）<b>50,000<small>円</small></b></div></div>
+        <details><summary>含まれる内容を見る</summary>
+          <ul class="ck"><li>見やすく仕上げの内容すべて</li><li>素材をもとにした構成のご提案</li><li>冒頭の掴みの設計</li><li>動きのある文字演出</li><li>場面転換の演出</li><li>ロゴ・写真・図の挿入</li><li>ブランドカラーに合わせた色調整</li></ul>
+          <div class="no">含まれないもの：3D、光のエフェクト、図解アニメ、イラスト、アニメーション、オリジナル楽曲</div>
+        </details>
+        <div class="dl">確認用動画のお届け：リール4日／企業PV 5〜7営業日<br>無料修正：2回</div>
+      </div>
+    </div>
+    <div class="note">プランは<b>「編集」の料金</b>です。3D・光のエフェクト・図解アニメ・イラストなどは、必要なものだけ<a href="#options" style="text-decoration:underline">オプション</a>で追加できます。</div>
+  </div>
+</section>
+
+<section class="s alt" id="check">
+  <div class="wrap">
+    <h2 class="h2">3つの質問で、合うプランと金額がわかります</h2>
+    <p class="sub">選ぶだけで、おすすめのプランと目安の金額を表示します。そのままメールでご相談いただけます。</p>
+    <div class="quiz">
+      <div class="q">
+        <div class="qt"><span>1</span>どんな動画ですか？</div>
+        <div class="ch c2">
+          <label><input type="radio" name="len" value="reel"><span>リール・ショート動画<small>〜60秒</small></span></label>
+          <label><input type="radio" name="len" value="pv"><span>企業PV・紹介動画<small>60〜120秒</small></span></label>
+        </div>
+      </div>
+      <div class="q">
+        <div class="qt"><span>2</span>動画の構成（何をどの順番で見せるか）は？</div>
+        <div class="ch c3">
+          <label><input type="radio" name="plan" value="cut"><span>素材の流れのままでいい<small>不要な部分を切って整えてほしい</small></span></label>
+          <label><input type="radio" name="plan" value="std"><span>流れは決まっている<small>テンポよく見やすくしてほしい</small></span></label>
+          <label><input type="radio" name="plan" value="omk"><span>何を伝えればいいかわからない<small>構成から相談したい</small></span></label>
+        </div>
+      </div>
+      <div class="q">
+        <div class="qt"><span>3</span>足したいものはありますか？<small style="font-weight:400;color:var(--sub);margin-left:6px">いくつでも・なしでもOK</small></div>
+        <div class="opts" id="opts"></div>
+      </div>
+      <div class="res empty" id="res">質問1と2を選ぶと、ここに結果が表示されます。</div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="why">
+  <div class="wrap">
+    <h2 class="h2">選ばれる理由</h2>
+    <p class="quote">「制作会社に頼むほどの予算はない。<br>でも、切ってつなぐだけでは物足りない」</p>
+    <p>そんな方のために、制作会社並みの対応範囲を、個人ならではの価格でお受けしています。</p>
+    <div class="whys">
+      <div class="wy"><div class="n">01</div><h3>制作会社並みの範囲を、個人の価格で</h3><p>台本から3D・光の演出、イラスト、アニメーション、音楽まで。必要なものだけ選べて、1本から頼めます。</p></div>
+      <div class="wy"><div class="n">02</div><h3>編集者と直接やり取りできる</h3><p>営業担当やディレクターを挟まないので、伝言で意図がずれず、そのぶんの費用もかかりません。</p></div>
+      <div class="wy"><div class="n">03</div><h3>「見る人の気持ち」から逆算して編集</h3><p>15年間の対面での接客で、人がどこで興味を持ち、どこで離れるかを見てきました。その感覚をカットの順番やテロップに生かします。</p></div>
+      <div class="wy"><div class="n">04</div><h3>予算に合わせて、効果の大きい順にご提案</h3><p>動画を「集客やファンづくりの道具」として考え、限られた予算で何を足すと一番伝わるかを一緒に決めます。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s alt" id="tech">
+  <div class="wrap">
+    <h2 class="h2">足すと、動画はこう変わる</h2>
+    <p class="sub">それぞれの技術で、動画の価値がどう上がるか。気になるものをタップしてください。</p>
+    <div class="acc">
+      <details><summary><span class="t">モーショングラフィックス<small>図解・アイコン・数字・グラフに動きをつける</small></span><span class="pr">5,000円〜</span><span class="pm"></span></summary>
+        <div class="body"><div class="up"><b>価値が上がるポイント</b><br>言葉だけでは伝わりにくいサービスの仕組みや実績の数字が、数秒で理解しやすくなります。</div><div class="fit">向いている動画：サービス説明、料金や実績の紹介、採用動画</div></div></details>
+      <details><summary><span class="t">3D演出<span class="new">NEW</span><small>文字・ロゴ・商品を立体にして、奥行きのある動きで見せる</small></span><span class="pr">8,000円〜</span><span class="pm"></span></summary>
+        <div class="body"><div class="up"><b>価値が上がるポイント</b><br>平面の映像の中で高級感と迫力が出て、流し見されやすいSNSでも目に留まりやすくなります。商品の形や質感も伝わります。</div><div class="fit">向いている動画：ブランドCM、新商品紹介、オープン告知</div></div></details>
+      <details><summary><span class="t">光のエフェクト<span class="new">NEW</span><small>光が走る・きらめく・やわらかく光る</small></span><span class="pr">3,000円〜</span><span class="pm"></span></summary>
+        <div class="body"><div class="up"><b>価値が上がるポイント</b><br>見てほしいポイントに自然と目線を集められます。華やかさや上質感を足したいときにも効果的です。</div><div class="fit">向いている動画：美容・ブライダル・高級商材、キャンペーン告知</div></div></details>
+      <details><summary><span class="t">ロゴアニメーション<small>会社やお店のロゴが動いて登場する数秒の演出</small></span><span class="pr">5,000円〜</span><span class="pm"></span></summary>
+        <div class="body"><div class="up"><b>価値が上がるポイント</b><br>動画の最初や最後に毎回入れることで名前を覚えてもらいやすくなり、シリーズ動画の「顔」になります。</div><div class="fit">向いている動画：企業PV、YouTube・SNSのシリーズ</div></div></details>
+      <details><summary><span class="t">イラスト・キャラクター<small>説明用のイラスト、オリジナルキャラクター</small></span><span class="pr">3,000円〜</span><span class="pm"></span></summary>
+        <div class="body"><div class="up"><b>価値が上がるポイント</b><br>写真がない場面や顔出しできない内容も表現でき、親しみやすさが出ます。キャラクターは繰り返し使える資産になります。</div><div class="fit">向いている動画：解説動画、SNSのシリーズ、店舗紹介</div></div></details>
+      <details><summary><span class="t">アニメーション動画<small>キャラクターが動くアニメ、MV風の映像</small></span><span class="pr">30,000円〜</span><span class="pm"></span></summary>
+        <div class="body"><div class="up"><b>価値が上がるポイント</b><br>実写では撮れない場面をストーリーで見せられます。続きが気になる形にすれば、シリーズでファンづくりにもつながります。</div><div class="fit">向いている動画：企業SNSのシリーズ企画、ブランドの世界観づくり</div></div></details>
+      <details><summary><span class="t">オリジナル楽曲<small>動画の雰囲気に合わせたオリジナル曲</small></span><span class="pr">10,000円〜</span><span class="pm"></span></summary>
+        <div class="body"><div class="up"><b>価値が上がるポイント</b><br>他の動画と曲がかぶらず、世界観が統一されます。同じ曲を使い続ければ、耳でも覚えてもらえます。</div><div class="fit">向いている動画：ブランドCM、シリーズ動画</div></div></details>
+      <details><summary><span class="t">ナレーション<small>内容を声で伝える読み上げ</small></span><span class="pr">3,000円〜</span><span class="pm"></span></summary>
+        <div class="body"><div class="up"><b>価値が上がるポイント</b><br>テロップを読まなくても内容が伝わるので、ながら見の方や文字を読むのが苦手な方にも届きます。</div><div class="fit">向いている動画：サービス説明、企業PV、解説動画</div></div></details>
+    </div>
+    <div class="pick">
+      <b>迷ったときは</b><br>
+      わかりやすさを上げたい → モーショングラフィックス・ナレーション<br>
+      高級感・特別感を出したい → 3D演出・光のエフェクト<br>
+      名前や世界観を覚えてもらいたい → ロゴアニメーション・オリジナル楽曲・キャラクター
+    </div>
+  </div>
+</section>
+
+<section class="s" id="options">
+  <div class="wrap">
+    <h2 class="h2">オプション・ご注意</h2>
+    <div class="giftbox">
+      <span class="tg">初回特典</span>
+      <h3>初めてのご依頼は、お好きなオプションを1つ無料でお付けします</h3>
+      <p>ご依頼プランの料金と同じ金額まで（上限10,000円）。例：リールなら、カット編集は3,000円まで、見やすく仕上げは5,000円まで、構成おまかせは9,000円まで（3D文字・ロゴ演出も無料）。<br>対象外：オリジナル楽曲・アニメーション動画・3Dオブジェクト演出</p>
+    </div>
+    <div class="acc">
+      <details><summary><span class="t">オプション料金の一覧<small>グラフィック・音・企画・対応</small></span><span class="pm"></span></summary>
+        <div class="body">
+          <div class="olh">グラフィック・音</div>
+          <div class="ol">
+            <div><div class="oi"><span>モーショングラフィックス</span><b>5,000円〜</b></div><div class="oi"><span>3D文字・ロゴ演出（〜5秒）</span><b>8,000円〜</b></div><div class="oi"><span>3Dオブジェクト演出（〜15秒）<small>特典対象外</small></span><b>30,000円〜</b></div><div class="oi"><span>光のエフェクト（1シーン）</span><b>3,000円〜</b></div><div class="oi"><span>ロゴアニメーション</span><b>5,000円〜</b></div><div class="oi"><span>説明用イラスト（1点）</span><b>3,000円〜</b></div></div>
+            <div><div class="oi"><span>オリジナルキャラクター制作</span><b>10,000円〜</b></div><div class="oi"><span>アニメーション動画<small>特典対象外</small></span><b>30,000円〜</b></div><div class="oi"><span>オリジナル楽曲<small>特典対象外</small></span><b>10,000円〜</b></div><div class="oi"><span>ナレーション</span><b>3,000円〜</b></div><div class="oi"><span>SNS用漫画（1ページ）</span><b>3,000円〜</b></div><div class="oi"><span>サムネイル作成</span><b>2,000円〜</b></div></div>
+          </div>
+          <p class="small">3Dオブジェクト演出：商品や建物などを立体で作り、回したり近づいたりして見せる演出です。形の複雑さによりお見積もりします。</p>
+          <div class="olh">企画・対応</div>
+          <div class="ol">
+            <div><div class="oi"><span>撮影前の台本づくり</span><b>リール3,000円／PV 10,000円</b></div><div class="oi"><span>追加修正（1回）</span><b>リール1,500円／PV 5,000円</b></div></div>
+            <div><div class="oi"><span>特急（約半分の日数でお届け）</span><b>基本料金の30%</b></div><div class="oi"><span>縦横など別サイズの書き出し</span><b>1サイズ2,000円</b></div></div>
+          </div>
+          <div class="diffbox"><b>「撮影前の台本づくり」と「構成おまかせ」の違い</b><br>構成おまかせ：撮り終わった素材をもとに、伝わる順番や見せ方をご提案します（撮影後）<br>撮影前の台本づくり：これから撮る内容（何を撮るか・何を話すか・シーンの順番）を一緒に決めます（撮影前）</div>
+        </div></details>
+      <details><summary><span class="t">プランとオプションの対応表<small>何がプランに入り、何をオプションで足すか</small></span><span class="pm"></span></summary>
+        <div class="body"><div class="scroll"><table class="cmp mx">
+          <tr><th>内容</th><th>カット編集</th><th>見やすく仕上げ</th><th>構成おまかせ</th></tr>
+          <tr><td>構成・冒頭の掴み</td><td>お客様／素材の流れ</td><td>お客様／素材の流れ</td><td class="y">ご提案</td></tr>
+          <tr><td>カット・テロップ・明るさ／音量</td><td class="y">含む</td><td class="y">含む</td><td class="y">含む</td></tr>
+          <tr><td>BGM・効果音・テンポ・色味</td><td class="n">ー</td><td class="y">含む</td><td class="y">含む</td></tr>
+          <tr><td>文字の動き・場面転換・ロゴや図の挿入</td><td class="n">ー</td><td class="n">ー</td><td class="y">含む</td></tr>
+          <tr><td>図解アニメ・3D・光・イラスト・アニメ・楽曲・ナレーション</td><td class="o">追加できる</td><td class="o">追加できる</td><td class="o">追加できる</td></tr>
+        </table></div></div></details>
+      <details><summary><span class="t">お約束・ご注意</span><span class="pm"></span></summary>
+        <div class="body">
+          <div class="olh">お約束</div>
+          <ul class="dot"><li>ご連絡は24時間以内にお返事します</li><li>仕上がりの予定日をご依頼時にお伝えします</li><li>修正はタイムコード付きでご指示いただければ、往復を最小限にします</li><li>編集者本人が最初から最後まで担当します</li></ul>
+          <div class="olh">ご注意</div>
+          <ul class="dot"><li>カット編集・見やすく仕上げで「構成のご提案・文字の動き・場面転換」をご希望の場合は、構成おまかせへの変更となります</li><li>3D・光のエフェクトなどの制作オプションは、どのプランにも追加できます。3D・アニメーションを付ける場合は、BGMや色味も整う「見やすく仕上げ」以上がおすすめです</li><li>構成の大幅な変更は、修正回数とは別にお見積もりいたします</li><li>BGM・素材は商用利用可能なものを使用します</li></ul>
+        </div></details>
+      <details><summary><span class="t">一般的な料金の目安との比較<small>編集のみ・1本あたり</small></span><span class="pm"></span></summary>
+        <div class="body"><div class="scroll"><table class="cmp" style="min-width:520px">
+          <tr><th>依頼先</th><th>リール（〜60秒）</th><th>企業PV（60〜120秒）</th><th>特徴</th></tr>
+          <tr><td>フリーランス</td><td>3,000〜15,000円</td><td>10,000〜150,000円</td><td>価格や対応範囲は人によって大きく異なる</td></tr>
+          <tr><td>編集代行会社</td><td>15,000〜40,000円</td><td>30,000〜80,000円</td><td>品質管理の体制があり、担当者経由のやり取り</td></tr>
+          <tr><td>映像制作会社</td><td>ー</td><td>50,000〜500,000円</td><td>演出・アニメーションまで対応、費用は高め</td></tr>
+          <tr class="me"><td>当方</td><td>3,000〜9,000円</td><td>12,000〜50,000円</td><td>編集者と直接やり取り。台本・3D・イラスト・アニメまで一括で相談できる</td></tr>
+        </table></div><p class="small">一般的な料金は、公開されている相場情報をもとにした目安です。内容・尺・修正回数により変動します。</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="wrap">
+    <h2>まずは、作りたい動画を<br>お聞かせください。</h2>
+    <p>お見積もりやご相談は無料です。24時間以内にお返事します。</p>
+    <div class="row">
+      <a class="btn js-mail" href="#">メールで相談する</a>
+      <a class="btn ghost" href="../#works">作品を見る</a>
+    </div>
+    <a class="mail js-mail" href="#">terada0076@gmail.com</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 寺田健志</div></footer>
+<a class="btn float js-mail" href="#">メールで相談する</a>
+
+<script>
+const PLANS={cut:{name:"カット編集",reel:3000,pv:12000,why:"素材の流れを活かして、不要な部分を切って整えます。"},
+  std:{name:"見やすく仕上げ",reel:5000,pv:25000,why:"決まっている流れのまま、BGMやテンポ、色味まで整えます。"},
+  omk:{name:"構成おまかせ",reel:9000,pv:50000,why:"素材をもとに、伝わる順番と冒頭の掴みから考えます。"}};
+const OPTS=[
+  {id:"motion",n:"図解・数字を動かす",d:"モーショングラフィックス",p:5000},
+  {id:"3d",n:"3D文字・ロゴ演出",d:"立体で高級感",p:8000},
+  {id:"3dobj",n:"3Dで商品を見せる",d:"3Dオブジェクト演出",p:30000,x:1},
+  {id:"light",n:"光のエフェクト",d:"華やかさ・目線を集める",p:3000},
+  {id:"logo",n:"ロゴアニメーション",d:"名前を覚えてもらう",p:5000},
+  {id:"illust",n:"説明用イラスト",d:"1点",p:3000},
+  {id:"chara",n:"オリジナルキャラクター",d:"繰り返し使える",p:10000},
+  {id:"anime",n:"アニメーション動画",d:"ストーリーで見せる",p:30000,x:1},
+  {id:"music",n:"オリジナル楽曲",d:"世界観を統一",p:10000,x:1},
+  {id:"narr",n:"ナレーション",d:"声で伝える",p:3000},
+  {id:"script",n:"撮影前の台本づくり",d:"これから撮る内容を決める",p:{reel:3000,pv:10000}},
+  {id:"thumb",n:"サムネイル作成",d:"",p:2000}];
+const yen=v=>v.toLocaleString("ja-JP")+"円";
+const box=document.getElementById("opts");
+box.innerHTML=OPTS.map(o=>`<label><input type="checkbox" value="${o.id}"><span>${o.n}${o.d?`<small>${o.d}</small>`:""}</span></label>`).join("");
+const res=document.getElementById("res");
+let lastBody="";
+function calc(){
+  const len=document.querySelector('input[name=len]:checked')?.value;
+  const pk=document.querySelector('input[name=plan]:checked')?.value;
+  if(!len||!pk){res.className="res empty";res.innerHTML="質問1と2を選ぶと、ここに結果が表示されます。";lastBody="";setMail();return;}
+  const P=PLANS[pk],base=P[len];
+  const sel=[...box.querySelectorAll("input:checked")].map(i=>OPTS.find(o=>o.id===i.value));
+  const rows=sel.map(o=>({n:o.n,p:typeof o.p==="object"?o.p[len]:o.p,x:o.x}));
+  const sub=base+rows.reduce((a,r)=>a+r.p,0);
+  const cap=Math.min(base,10000);
+  const elig=rows.filter(r=>!r.x&&r.p<=cap).sort((a,b)=>b.p-a.p)[0];
+  const lenTxt=len==="reel"?"リール（〜60秒）":"企業PV（60〜120秒）";
+  let warn="";
+  if(pk==="cut"&&sel.some(o=>["3d","3dobj","anime"].includes(o.id)))warn=`<p class="fine">3D・アニメーションを付ける場合は、BGMや色味も整う「見やすく仕上げ」以上がおすすめです。</p>`;
+  res.className="res";
+  res.innerHTML=`<div class="lbl">あなたにおすすめのプラン</div><div class="pn">${P.name}</div><div class="why">${P.why}</div>
+  <table><tr><td>${P.name}・${lenTxt}</td><td>${yen(base)}</td></tr>
+  ${rows.map(r=>`<tr><td>${r.n}</td><td>${yen(r.p)}〜</td></tr>`).join("")}
+  <tr class="tot"><td>目安の合計（税別）</td><td>${yen(sub)}${rows.length?"〜":""}</td></tr></table>
+  ${elig?`<div class="gift">初回のご依頼なら、${elig.n}（${yen(elig.p)}分）が無料になり、<b>${yen(sub-elig.p)}${rows.length>1?"〜":""}</b>になります。</div>`:`<div class="gift">初回のご依頼は、オプションを1つ無料でお付けします（${yen(cap)}まで）。</div>`}
+  ${warn}<p class="fine">「〜」の付いた金額は、内容によって変わります。正式な金額はご相談のうえでお見積もりします。</p>
+  <a class="btn js-mail" href="#">この内容で相談する</a>`;
+  lastBody=`■診断結果\r\nプラン：${P.name}（${lenTxt}）\r\n追加したいもの：${rows.length?rows.map(r=>r.n).join("、"):"なし"}\r\n目安の合計：${yen(sub)}${rows.length?"〜":""}（税別）\r\n\r\n`;
+  setMail();
+}
+function setMail(){
+  const body="寺田様\r\n\r\n料金ページを拝見し、ご連絡しました。\r\n\r\n"+lastBody+"■会社名・店名：\r\n■お名前：\r\n■作りたい動画の内容：\r\n■希望の納期：\r\n";
+  const m="mailto:terada0076@gmail.com?subject="+encodeURIComponent("映像制作のご相談（料金ページより）")+"&body="+encodeURIComponent(body);
+  document.querySelectorAll(".js-mail").forEach(a=>a.href=m);
+}
+document.querySelector(".quiz").addEventListener("change",calc);
+setMail();
+</script>
+</body>
+</html>
