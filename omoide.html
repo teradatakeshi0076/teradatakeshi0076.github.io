@@ -46,11 +46,6 @@ li { position: relative; padding-left: 1.1em; } li::before { content: "・"; col
 .contact p { font-size: 9.5pt; color: #6d5a64; margin-top: 1.5mm; line-height: 1.7; }
 .mail { display: inline-block; margin-top: 3mm; font-size: 15pt; color: #fff; background: #e8739a; padding: 2.6mm 7mm; border-radius: 8mm; text-decoration: none; letter-spacing: .03em; }
 
-.fb-lead { margin-top: 5mm !important; font-size: 9pt !important; }
-.fb { display: flex; flex-wrap: wrap; gap: 3mm; margin-top: 3mm; }
-.fb button { font: inherit; font-size: 10pt; color: #c23f74; background: #fff; border: 2px solid #f1b3cb; border-radius: 8mm; padding: 2.2mm 5mm; cursor: pointer; }
-.fb-done { color: #2f8a6b !important; font-weight: 700; min-height: 1.5em; }
-@media print { .fb-lead, .fb, .fb-done { display: none; } }
 /* 画面で見るとき(スマホ・パソコン)。印刷とPDFはA4のまま */
 @media screen {
   html { width: auto; height: auto; overflow-x: hidden; overflow-y: auto; }
@@ -78,9 +73,7 @@ li { position: relative; padding-left: 1.1em; } li::before { content: "・"; col
   .steps div { flex: 0 0 calc(50% - 2vw); }
   .contact { margin: 8vw 6vw 0; padding: 6vw; }
   .mail { font-size: 4.6vw; padding: 3.5vw 6vw; }
-  .fb button { font-size: 3.6vw; padding: 2.6vw 4vw; }
-  .fb-lead br { display: none; }
-}
+    }
 </style></head><body>
 <div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
 <main>
@@ -116,34 +109,5 @@ li { position: relative; padding-left: 1.1em; } li::before { content: "・"; col
   <h3>ご相談・お申し込み</h3>
   <p>メールアドレスを押すと、質問の項目が入ったメールが開きます</p>
   <a class="mail" href="mailto:terada0076@gmail.com?subject=%E6%80%9D%E3%81%84%E5%87%BA%E3%83%A0%E3%83%BC%E3%83%93%E3%83%BC%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87%28%E7%B4%B9%E4%BB%8B%E3%81%AE%E6%96%B9%29&body=%E5%AF%BA%E7%94%B0%E3%81%95%E3%81%BE%0D%0A%0D%0A%E6%80%9D%E3%81%84%E5%87%BA%E3%83%A0%E3%83%BC%E3%83%93%E3%83%BC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%0D%0A%0D%0A%E2%96%A0%20%E3%81%8A%E5%90%8D%E5%89%8D%3A%0D%0A%E2%96%A0%20%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%8F%E3%81%A0%E3%81%95%E3%81%A3%E3%81%9F%E6%96%B9%E3%81%AE%E3%81%8A%E5%90%8D%E5%89%8D%3A%0D%0A%E2%96%A0%20%E3%81%94%E5%B8%8C%E6%9C%9B%E3%81%AE%E3%83%97%E3%83%A9%E3%83%B3%28%E5%86%99%E7%9C%9F%E3%81%A8%E6%9B%B2/%E6%80%9D%E3%81%84%E5%87%BA%E3%81%AE%E6%BC%94%E5%87%BA%E3%81%A4%E3%81%8D/%E3%81%BE%E3%82%8B%E3%81%94%E3%81%A8%E3%81%8A%E3%81%BE%E3%81%8B%E3%81%9B/%E3%81%BE%E3%81%A0%E6%B1%BA%E3%82%81%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%29%3A%0D%0A%E2%96%A0%20%E4%B8%BB%E5%BD%B9%E3%81%AE%E3%81%8A%E5%90%8D%E5%89%8D%E3%81%A8%E8%AA%AD%E3%81%BF%E6%96%B9%3A%0D%0A%E2%96%A0%20%E7%94%9F%E3%81%BE%E3%82%8C%E3%81%9F%E6%97%A5%3A%0D%0A%E2%96%A0%20%E5%86%99%E7%9C%9F%E3%81%A8%E5%8B%95%E7%94%BB%E3%81%AE%E3%81%8A%E3%81%8A%E3%82%88%E3%81%9D%E3%81%AE%E6%95%B0%3A%0D%0A%E2%96%A0%20%E3%81%94%E5%B8%8C%E6%9C%9B%E3%81%AE%E4%BB%95%E4%B8%8A%E3%81%8C%E3%82%8A%E6%99%82%E6%9C%9F%3A%0D%0A%E2%96%A0%20%E4%BD%BF%E3%81%86%E5%A0%B4%E9%9D%A2%28%E5%AE%B6%E6%97%8F%E3%81%A7%E8%A6%8B%E3%82%8B/%E3%81%8A%E7%A5%9D%E3%81%84%E3%81%AE%E5%B8%AD%E3%81%A7%E6%B5%81%E3%81%99/SNS%E3%81%AB%E8%BC%89%E3%81%9B%E3%82%8B%20%E3%81%AA%E3%81%A9%29%3A%0D%0A%E2%96%A0%20%E3%81%94%E8%B3%AA%E5%95%8F%E3%81%AA%E3%81%A9%3A%0D%0A">terada0076@gmail.com</a>
-  <p class="fb-lead">LINEなどのアプリの中で開いていると、メールが開かないことがあります。<br>その場合はこちらをコピーして、メールに貼り付けてください</p>
-  <div class="fb"><button type="button" data-copy="addr">メールアドレスをコピー</button><button type="button" data-copy="body">質問の項目をコピー</button></div>
-  <p class="fb-done" id="fbDone" role="status"></p>
 </div>
-<textarea id="tplBody" hidden>寺田さま
-
-思い出ムービーについて相談したいです。
-
-■ お名前:
-■ ご紹介くださった方のお名前:
-■ ご希望のプラン(写真と曲/思い出の演出つき/まるごとおまかせ/まだ決めていない):
-■ 主役のお名前と読み方:
-■ 生まれた日:
-■ 写真と動画のおおよその数:
-■ ご希望の仕上がり時期:
-■ 使う場面(家族で見る/お祝いの席で流す/SNSに載せる など):
-■ ご質問など:
-</textarea>
-<script>
-// アプリ内ブラウザでは mailto が無視されることがあるので、コピーで代わりに使えるようにする
-function copyText(t){
-  if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t);
-  var a=document.createElement('textarea'); a.value=t; a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
-  try { document.execCommand('copy'); } finally { a.remove(); } return Promise.resolve();
-}
-document.querySelectorAll('[data-copy]').forEach(function(b){ b.addEventListener('click', function(){
-  var t = b.dataset.copy==='addr' ? 'terada0076@gmail.com' : document.getElementById('tplBody').value;
-  copyText(t).then(function(){ document.getElementById('fbDone').textContent = (b.dataset.copy==='addr' ? 'メールアドレス' : '質問の項目') + 'をコピーしました'; });
-}); });
-</script>
 </body></html>
