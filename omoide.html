@@ -31,6 +31,8 @@ li { position: relative; padding-left: 1.1em; } li::before { content: "・"; col
 .badge { font-family: "Hiragino Mincho ProN", serif; font-weight: 600; font-size: 17pt; background: #fff; color: #c23f74; padding: 1.6mm 5mm; border-radius: 10mm; letter-spacing: .08em; white-space: nowrap; }
 .sp-text { font-size: 10pt; font-weight: 600; line-height: 1.5; padding-right: 4mm; }
 .tok { display: block; font-size: 8.5pt; font-weight: 700; color: #c23f74; letter-spacing: .06em; }
+.name { grid-column: 1; grid-row: 1; } .plan ul { grid-column: 2; grid-row: 1; } .price { grid-column: 3; grid-row: 1; }
+.best-msg { grid-column: 1 / -1; grid-row: 2; font-family: "Hiragino Mincho ProN", serif; font-weight: 600; font-size: 11pt; line-height: 1.7; color: #9c3664; }
 .reg { font-size: 9.5pt; color: #8f7c86; }
 .ref { font-size: 12pt; color: #c23f74; margin-top: 1mm; }
 .ref b { font-family: "Hiragino Mincho ProN", serif; font-size: 32pt; font-weight: 600; letter-spacing: .02em; }
@@ -57,6 +59,9 @@ li { position: relative; padding-left: 1.1em; } li::before { content: "・"; col
   .special { flex-direction: column; align-items: stretch; width: auto; border-radius: 6vw; gap: 2.5vw; padding: 3vw 3vw 4vw; }
   .badge { font-size: 7.4vw; text-align: center; padding: 2.5vw 4vw; border-radius: 4vw; }
   .sp-text { font-size: 3.6vw; text-align: center; padding: 0; }
+  .plan .name { grid-column: 1; grid-row: 1; }
+  .best-msg { grid-row: 3; font-size: 4vw; }
+  .best-msg br { display: none; }
   .intro br, .note br { display: none; }
   .intro, .note, .contact p { word-break: normal; }
   .plan { grid-template-columns: 1fr auto; gap: 3vw 4vw; padding: 5vw; }
@@ -77,18 +82,19 @@ li { position: relative; padding-left: 1.1em; } li::before { content: "・"; col
   <p class="intro">お子さんの名前や思い出を入れたオリジナルの歌に合わせて<br>生まれた日からの写真と動画を、1本のムービーに仕上げます</p>
   <div class="plans"><section class="plan">
   <div class="name"><p class="sub">まずは歌と写真で</p><h2>写真と曲</h2></div>
-  <ul><li>写真と動画をつないだ90秒前後の映像</li><li>名前や思い出を入れたオリジナルの歌</li><li>歌に合わせた歌詞の字幕</li></ul>
+  <ul><li>写真や動画をつないだ1分半ほどの映像</li><li>名前や思い出が歌詞になった世界にひとつの歌</li><li>歌に合わせて歌詞が画面に出ます</li></ul>
   <div class="price"><p class="reg">通常 <s>4万円</s></p><p class="ref"><span class="tok">紹介特別価格</span><b>3</b>万円</p></div>
 </section><section class="plan">
   <div class="name"><p class="sub">言葉と写真がかわいく動く</p><h2>思い出の演出つき</h2></div>
-  <ul><li>写真と曲の内容すべて</li><li>思い出の言葉が動く文字の演出</li><li>文字の形の中に写真や映像が映る演出</li><li>歌の拍に合わせた効果音</li><li>SNS用の表紙画像 3サイズ</li></ul>
+  <ul><li>「写真と曲」の内容すべて</li><li>思い出の言葉や口ぐせがかわいく動きます</li><li>大きな文字の中に写真や動画が映る見せ方</li><li>場面の変わり目にキラキラなどの効果音</li><li>インスタなどに載せるときの表紙の画像</li></ul>
   <div class="price"><p class="reg">通常 <s>7万円</s></p><p class="ref"><span class="tok">紹介特別価格</span><b>5</b>万円</p></div>
 </section><section class="plan best">
   <div class="name"><p class="sub">いちばん人気</p><h2>まるごとおまかせ</h2></div>
-  <ul><li>思い出の演出つきの内容すべて</li><li>3Dの光としゃぼん玉の演出</li><li>人物の切り抜きと写真を立体的に見せる演出</li><li>お子さんの声や笑い声を歌に入れる演出</li></ul>
+  <ul><li>「思い出の演出つき」の内容すべて</li><li>しゃぼん玉や光の粒が舞う夢のような映像</li><li>写真の中のお子さんが浮き出るように動きます</li><li>お子さんの声や笑い声を歌の中に入れます</li></ul>
+  <p class="best-msg">季節ごと 1年ごとに作って残していくと そのときの表情や気持ちが <br>そのまま映像になり 大きくなったときの家族の宝物になります</p>
   <div class="price"><p class="reg">通常 <s>9万円</s></p><p class="ref"><span class="tok">紹介特別価格</span><b>6</b>万円</p></div>
 </section></div>
-  <p class="note">表示の価格は、ご紹介の方に限ったものです。<br>仕上がりは横長のMP4でお渡しします。素材の数や長さが大きく変わる場合は、事前にご相談します。</p>
+  <p class="note">表示の価格はご紹介の方に限ったものです。完成した動画はデータでお渡しします。<br>写真や動画の数が多い場合や長さを変えたい場合は、事前にご相談します。</p>
   <div class="flow"><h3>ご依頼の流れ</h3>
     <div class="steps">
       <div><b>お申し込み</b>下のメールから<br>ご連絡ください</div>
