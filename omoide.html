@@ -1,9 +1,9 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta property="og:title" content="わが子のための思い出ムービー ご紹介の方だけの特別価格">
+<meta property="og:title" content="【特別紹介ページ】わが子のための思い出ムービー">
 <meta property="og:description" content="名前や思い出を入れたオリジナルの歌に合わせて、生まれた日からの写真と動画を1本のムービーに">
-<meta property="og:type" content="website"><title>思い出ムービー 紹介の方限定の価格表</title>
+<meta property="og:type" content="website"><title>特別紹介ページ｜わが子のための思い出ムービー</title>
 <style>
 html { width: 210mm; height: 297mm; overflow: hidden; }
 @page { size: A4; margin: 0; }
@@ -15,7 +15,7 @@ body { width: 210mm; height: 297mm; font-family: "Hiragino Sans", "Noto Sans JP"
 .g3 { width: 110mm; height: 110mm; right: -50mm; bottom: -40mm; background: radial-gradient(circle, rgba(166,232,214,.4), rgba(166,232,214,0) 70%); }
 main { position: relative; padding: 15mm 18mm 0; }
 .lead { font-size: 10.5pt; color: #b0557d; letter-spacing: .12em; }
-h1 { font-family: "Hiragino Mincho ProN", serif; font-weight: 600; font-size: 27pt; line-height: 1.3; margin-top: 2.5mm; letter-spacing: .04em; }
+h1 { font-family: "Hiragino Mincho ProN", serif; font-weight: 600; font-size: 27pt; line-height: 1.3; margin-top: 6mm; letter-spacing: .04em; }
 .intro { font-size: 10.5pt; line-height: 1.9; margin-top: 6mm; color: #5b4652; }
 .plans { margin-top: 8mm; }
 .plan { display: grid; grid-template-columns: 48mm minmax(0, 1fr) 30mm; gap: 5mm; align-items: start; padding: 5.5mm 6mm; border-radius: 6mm; }
@@ -27,6 +27,10 @@ h2 { font-family: "Hiragino Mincho ProN", serif; font-weight: 600; font-size: 16
 ul { list-style: none; font-size: 10pt; line-height: 1.75; color: #4a3742; padding-top: 1mm; }
 li { position: relative; padding-left: 1.1em; } li::before { content: "・"; color: #e8739a; position: absolute; left: 0; }
 .price { text-align: right; }
+.special { display: flex; align-items: center; gap: 4mm; padding: 3mm; border-radius: 12mm; background: linear-gradient(100deg, #e8739a, #c98cf0); box-shadow: 0 6mm 14mm rgba(232,115,154,.35); color: #fff; width: fit-content; }
+.badge { font-family: "Hiragino Mincho ProN", serif; font-weight: 600; font-size: 17pt; background: #fff; color: #c23f74; padding: 1.6mm 5mm; border-radius: 10mm; letter-spacing: .08em; white-space: nowrap; }
+.sp-text { font-size: 10pt; font-weight: 600; line-height: 1.5; padding-right: 4mm; }
+.tok { display: block; font-size: 8.5pt; font-weight: 700; color: #c23f74; letter-spacing: .06em; }
 .reg { font-size: 9.5pt; color: #8f7c86; }
 .ref { font-size: 12pt; color: #c23f74; margin-top: 1mm; }
 .ref b { font-family: "Hiragino Mincho ProN", serif; font-size: 32pt; font-weight: 600; letter-spacing: .02em; }
@@ -50,6 +54,9 @@ li { position: relative; padding-left: 1.1em; } li::before { content: "・"; col
 @media screen and (max-width: 640px) {
   main { padding: 12vw 6vw 0; }
   h1 { font-size: 9vw; }
+  .special { flex-direction: column; align-items: stretch; width: auto; border-radius: 6vw; gap: 2.5vw; padding: 3vw 3vw 4vw; }
+  .badge { font-size: 7.4vw; text-align: center; padding: 2.5vw 4vw; border-radius: 4vw; }
+  .sp-text { font-size: 3.6vw; text-align: center; padding: 0; }
   .intro br, .note br { display: none; }
   .intro, .note, .contact p { word-break: normal; }
   .plan { grid-template-columns: 1fr auto; gap: 3vw 4vw; padding: 5vw; }
@@ -65,21 +72,21 @@ li { position: relative; padding-left: 1.1em; } li::before { content: "・"; col
 </style></head><body>
 <div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
 <main>
-  <p class="lead">ご紹介の方だけの特別価格</p>
+  <div class="special"><span class="badge">特別紹介ページ</span><span class="sp-text">ご紹介いただいた方だけがご覧になれる<br>特別価格のご案内です</span></div>
   <h1>わが子のための<br>思い出ムービー</h1>
   <p class="intro">お子さんの名前や思い出を入れたオリジナルの歌に合わせて<br>生まれた日からの写真と動画を、1本のムービーに仕上げます</p>
   <div class="plans"><section class="plan">
   <div class="name"><p class="sub">まずは歌と写真で</p><h2>写真と曲</h2></div>
   <ul><li>写真と動画をつないだ90秒前後の映像</li><li>名前や思い出を入れたオリジナルの歌</li><li>歌に合わせた歌詞の字幕</li></ul>
-  <div class="price"><p class="reg">通常 <s>4万円</s></p><p class="ref"><b>3</b>万円</p></div>
+  <div class="price"><p class="reg">通常 <s>4万円</s></p><p class="ref"><span class="tok">紹介特別価格</span><b>3</b>万円</p></div>
 </section><section class="plan">
   <div class="name"><p class="sub">言葉と写真がかわいく動く</p><h2>思い出の演出つき</h2></div>
   <ul><li>写真と曲の内容すべて</li><li>思い出の言葉が動く文字の演出</li><li>文字の形の中に写真や映像が映る演出</li><li>歌の拍に合わせた効果音</li><li>SNS用の表紙画像 3サイズ</li></ul>
-  <div class="price"><p class="reg">通常 <s>7万円</s></p><p class="ref"><b>5</b>万円</p></div>
+  <div class="price"><p class="reg">通常 <s>7万円</s></p><p class="ref"><span class="tok">紹介特別価格</span><b>5</b>万円</p></div>
 </section><section class="plan best">
   <div class="name"><p class="sub">いちばん人気</p><h2>まるごとおまかせ</h2></div>
   <ul><li>思い出の演出つきの内容すべて</li><li>3Dの光としゃぼん玉の演出</li><li>人物の切り抜きと写真を立体的に見せる演出</li><li>お子さんの声や笑い声を歌に入れる演出</li></ul>
-  <div class="price"><p class="reg">通常 <s>9万円</s></p><p class="ref"><b>6</b>万円</p></div>
+  <div class="price"><p class="reg">通常 <s>9万円</s></p><p class="ref"><span class="tok">紹介特別価格</span><b>6</b>万円</p></div>
 </section></div>
   <p class="note">表示の価格は、ご紹介の方に限ったものです。<br>仕上がりは横長のMP4でお渡しします。素材の数や長さが大きく変わる場合は、事前にご相談します。</p>
   <div class="flow"><h3>ご依頼の流れ</h3>
