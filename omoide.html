@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="わが子のための思い出ムービー ご紹介の方だけの特別価格">
+<meta property="og:description" content="名前や思い出を入れたオリジナルの歌に合わせて、生まれた日からの写真と動画を1本のムービーに">
+<meta property="og:type" content="website"><title>思い出ムービー 紹介の方限定の価格表</title>
+<style>
+html { width: 210mm; height: 297mm; overflow: hidden; }
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 210mm; height: 297mm; font-family: "Hiragino Sans", "Noto Sans JP", sans-serif; color: #3d2a35; background: #fff; position: relative; overflow: hidden; word-break: keep-all; line-break: strict; }
+.glow { position: absolute; border-radius: 50%; filter: blur(30px); }
+.g1 { width: 120mm; height: 120mm; right: -40mm; top: -45mm; background: radial-gradient(circle, rgba(247,168,196,.55), rgba(247,168,196,0) 70%); }
+.g2 { width: 100mm; height: 100mm; left: -45mm; top: 60mm; background: radial-gradient(circle, rgba(201,184,255,.45), rgba(201,184,255,0) 70%); }
+.g3 { width: 110mm; height: 110mm; right: -50mm; bottom: -40mm; background: radial-gradient(circle, rgba(166,232,214,.4), rgba(166,232,214,0) 70%); }
+main { position: relative; padding: 15mm 18mm 0; }
+.lead { font-size: 10.5pt; color: #b0557d; letter-spacing: .12em; }
+h1 { font-family: "Hiragino Mincho ProN", serif; font-weight: 600; font-size: 27pt; line-height: 1.3; margin-top: 2.5mm; letter-spacing: .04em; }
+.intro { font-size: 10.5pt; line-height: 1.9; margin-top: 6mm; color: #5b4652; }
+.plans { margin-top: 8mm; }
+.plan { display: grid; grid-template-columns: 48mm minmax(0, 1fr) 30mm; gap: 5mm; align-items: start; padding: 5.5mm 6mm; border-radius: 6mm; }
+.plan + .plan { margin-top: 3mm; }
+.best { background: linear-gradient(120deg, rgba(255,236,245,.95), rgba(244,238,255,.95)); }
+.sub { font-size: 9pt; color: #b0557d; letter-spacing: .08em; }
+.best .sub { color: #fff; background: #e8739a; display: inline-block; padding: .6mm 2.6mm; border-radius: 3mm; }
+h2 { font-family: "Hiragino Mincho ProN", serif; font-weight: 600; font-size: 16pt; margin-top: 1.5mm; white-space: nowrap; line-height: 1.35; }
+ul { list-style: none; font-size: 10pt; line-height: 1.75; color: #4a3742; padding-top: 1mm; }
+li { position: relative; padding-left: 1.1em; } li::before { content: "・"; color: #e8739a; position: absolute; left: 0; }
+.price { text-align: right; }
+.reg { font-size: 9.5pt; color: #8f7c86; }
+.ref { font-size: 12pt; color: #c23f74; margin-top: 1mm; }
+.ref b { font-family: "Hiragino Mincho ProN", serif; font-size: 32pt; font-weight: 600; letter-spacing: .02em; }
+.note { font-size: 9.5pt; color: #6d5a64; line-height: 1.8; margin-top: 5mm; padding: 0 6mm; }
+.flow { margin-top: 7mm; padding: 0 6mm; }
+.flow h3, .contact h3 { font-family: "Hiragino Mincho ProN", serif; font-weight: 600; font-size: 13pt; }
+.steps { display: flex; gap: 3mm; margin-top: 3.5mm; font-size: 9.5pt; line-height: 1.55; }
+.steps div { flex: 1; }
+.steps b { display: block; color: #c23f74; font-size: 10.5pt; margin-bottom: .8mm; }
+.contact { margin: 6mm 18mm 0; padding: 6mm 8mm; border-radius: 6mm; background: rgba(255,255,255,.75); }
+.contact p { font-size: 9.5pt; color: #6d5a64; margin-top: 1.5mm; line-height: 1.7; }
+.mail { display: inline-block; margin-top: 3mm; font-size: 15pt; color: #fff; background: #e8739a; padding: 2.6mm 7mm; border-radius: 8mm; text-decoration: none; letter-spacing: .03em; }
+
+/* 画面で見るとき(スマホ・パソコン)。印刷とPDFはA4のまま */
+@media screen {
+  html { width: auto; height: auto; overflow-x: hidden; overflow-y: auto; }
+  body { width: auto; height: auto; overflow-x: clip; padding-bottom: 14mm; }
+  main { max-width: 210mm; margin: 0 auto; }
+  .contact { max-width: 174mm; margin: 6mm auto 0; }
+}
+@media screen and (max-width: 640px) {
+  main { padding: 12vw 6vw 0; }
+  h1 { font-size: 9vw; }
+  .intro br, .note br { display: none; }
+  .intro, .note, .contact p { word-break: normal; }
+  .plan { grid-template-columns: 1fr auto; gap: 3vw 4vw; padding: 5vw; }
+  .plan ul { grid-column: 1 / -1; grid-row: 2; }
+  .plan .price { grid-column: 2; grid-row: 1; }
+  .ref b { font-size: 11vw; }
+  .note, .flow { padding: 0 2vw; }
+  .steps { flex-wrap: wrap; gap: 4vw 3vw; }
+  .steps div { flex: 0 0 calc(50% - 2vw); }
+  .contact { margin: 8vw 6vw 0; padding: 6vw; }
+  .mail { font-size: 4.6vw; padding: 3.5vw 6vw; }
+}
+</style></head><body>
+<div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
+<main>
+  <p class="lead">ご紹介の方だけの特別価格</p>
+  <h1>わが子のための<br>思い出ムービー</h1>
+  <p class="intro">お子さんの名前や思い出を入れたオリジナルの歌に合わせて<br>生まれた日からの写真と動画を、1本のムービーに仕上げます</p>
+  <div class="plans"><section class="plan">
+  <div class="name"><p class="sub">まずは歌と写真で</p><h2>写真と曲</h2></div>
+  <ul><li>写真と動画をつないだ90秒前後の映像</li><li>名前や思い出を入れたオリジナルの歌</li><li>歌に合わせた歌詞の字幕</li></ul>
+  <div class="price"><p class="reg">通常 <s>4万円</s></p><p class="ref"><b>3</b>万円</p></div>
+</section><section class="plan">
+  <div class="name"><p class="sub">言葉と写真がかわいく動く</p><h2>思い出の演出つき</h2></div>
+  <ul><li>写真と曲の内容すべて</li><li>思い出の言葉が動く文字の演出</li><li>文字の形の中に写真や映像が映る演出</li><li>歌の拍に合わせた効果音</li><li>SNS用の表紙画像 3サイズ</li></ul>
+  <div class="price"><p class="reg">通常 <s>7万円</s></p><p class="ref"><b>5</b>万円</p></div>
+</section><section class="plan best">
+  <div class="name"><p class="sub">いちばん人気</p><h2>まるごとおまかせ</h2></div>
+  <ul><li>思い出の演出つきの内容すべて</li><li>3Dの光としゃぼん玉の演出</li><li>人物の切り抜きと写真を立体的に見せる演出</li><li>お子さんの声や笑い声を歌に入れる演出</li></ul>
+  <div class="price"><p class="reg">通常 <s>9万円</s></p><p class="ref"><b>6</b>万円</p></div>
+</section></div>
+  <p class="note">表示の価格は、ご紹介の方に限ったものです。<br>仕上がりは横長のMP4でお渡しします。素材の数や長さが大きく変わる場合は、事前にご相談します。</p>
+  <div class="flow"><h3>ご依頼の流れ</h3>
+    <div class="steps">
+      <div><b>お申し込み</b>下のメールから<br>ご連絡ください</div>
+      <div><b>アンケート</b>名前の由来や<br>思い出を伺います</div>
+      <div><b>歌と映像づくり</b>写真と動画を<br>お送りください</div>
+      <div><b>確認と直し</b>見ていただいて<br>仕上げます</div>
+      <div><b>お届け</b>完成した動画を<br>お渡しします</div>
+    </div>
+  </div>
+</main>
+<div class="contact" style="background:linear-gradient(120deg, rgba(255,236,245,.9), rgba(240,250,246,.9))">
+  <h3>ご相談・お申し込み</h3>
+  <p>メールアドレスを押すと、質問の項目が入ったメールが開きます</p>
+  <a class="mail" href="mailto:terada0076@gmail.com?subject=%E6%80%9D%E3%81%84%E5%87%BA%E3%83%A0%E3%83%BC%E3%83%93%E3%83%BC%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87%28%E7%B4%B9%E4%BB%8B%E3%81%AE%E6%96%B9%29&body=%E5%AF%BA%E7%94%B0%E3%81%95%E3%81%BE%0A%0A%E6%80%9D%E3%81%84%E5%87%BA%E3%83%A0%E3%83%BC%E3%83%93%E3%83%BC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%0A%0A%E2%96%A0%20%E3%81%8A%E5%90%8D%E5%89%8D%3A%0A%E2%96%A0%20%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%8F%E3%81%A0%E3%81%95%E3%81%A3%E3%81%9F%E6%96%B9%E3%81%AE%E3%81%8A%E5%90%8D%E5%89%8D%3A%0A%E2%96%A0%20%E3%81%94%E5%B8%8C%E6%9C%9B%E3%81%AE%E3%83%97%E3%83%A9%E3%83%B3%28%E5%86%99%E7%9C%9F%E3%81%A8%E6%9B%B2/%E6%80%9D%E3%81%84%E5%87%BA%E3%81%AE%E6%BC%94%E5%87%BA%E3%81%A4%E3%81%8D/%E3%81%BE%E3%82%8B%E3%81%94%E3%81%A8%E3%81%8A%E3%81%BE%E3%81%8B%E3%81%9B/%E3%81%BE%E3%81%A0%E6%B1%BA%E3%82%81%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%29%3A%0A%E2%96%A0%20%E4%B8%BB%E5%BD%B9%E3%81%AE%E3%81%8A%E5%90%8D%E5%89%8D%E3%81%A8%E8%AA%AD%E3%81%BF%E6%96%B9%3A%0A%E2%96%A0%20%E7%94%9F%E3%81%BE%E3%82%8C%E3%81%9F%E6%97%A5%3A%0A%E2%96%A0%20%E5%86%99%E7%9C%9F%E3%81%A8%E5%8B%95%E7%94%BB%E3%81%AE%E3%81%8A%E3%81%8A%E3%82%88%E3%81%9D%E3%81%AE%E6%95%B0%3A%0A%E2%96%A0%20%E3%81%94%E5%B8%8C%E6%9C%9B%E3%81%AE%E4%BB%95%E4%B8%8A%E3%81%8C%E3%82%8A%E6%99%82%E6%9C%9F%3A%0A%E2%96%A0%20%E4%BD%BF%E3%81%86%E5%A0%B4%E9%9D%A2%28%E5%AE%B6%E6%97%8F%E3%81%A7%E8%A6%8B%E3%82%8B/%E3%81%8A%E7%A5%9D%E3%81%84%E3%81%AE%E5%B8%AD%E3%81%A7%E6%B5%81%E3%81%99/SNS%E3%81%AB%E8%BC%89%E3%81%9B%E3%82%8B%20%E3%81%AA%E3%81%A9%29%3A%0A%E2%96%A0%20%E3%81%94%E8%B3%AA%E5%95%8F%E3%81%AA%E3%81%A9%3A%0A">terada0076@gmail.com</a>
+</div>
+</body></html>
