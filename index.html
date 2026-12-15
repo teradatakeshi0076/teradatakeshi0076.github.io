@@ -637,7 +637,7 @@ dialog[open] .pl{animation:fadein .5s var(--ease)}
 
 <script>
 // short preview loops that exist in clips/ (YouTube ID); others show the still thumbnail
-const CLIPS=new Set(["okinawa-trip","swvdBrBjS6M","kogao-reel","uXufWKkc0Q8","-GYIwfv-Rl8","C1VOc-5YP-g","dbI2MsLsfEA","bGGxuGsrlu8","1qhzuGPzdlg","Drn8smpYTE0","myFZDLKI1Mg","5ngwPOzo8Jo"]);
+const CLIPS=new Set(["okinawa-trip","rRynMvQgRX8","swvdBrBjS6M","kogao-reel","uXufWKkc0Q8","-GYIwfv-Rl8","C1VOc-5YP-g","dbI2MsLsfEA","bGGxuGsrlu8","1qhzuGPzdlg","Drn8smpYTE0","myFZDLKI1Mg","5ngwPOzo8Jo"]);
 const works=[
  {id:"swvdBrBjS6M",v:1,img:"clips/swvdBrBjS6M-thumb.jpg",cat:"3D×モーション",t:"漢方アロマの3Dリール",s:"3Dグラフィックとモーショングラフィックスを掛け合わせた、贅沢な一本。",d:"3Dグラフィックとモーショングラフィックスを掛け合わせた、贅沢な40秒のリール。アニメの女性が線画へほどけ、光の線が肺から親指までの通り道をたどります。一滴が落ちた先に現れるのは、光の反射や液体の透明感まで作り込んだ3Dの小瓶。ナレーションと音楽も重ね、目に見えない香りの世界を映像にしました。"},
  {id:"kogao-reel",v:1,src:"media/kogao-reel.mp4",img:"clips/kogao-reel-thumb.jpg",cat:"図解・3D",t:"小顔矯正の解説リール",s:"頭蓋骨の立体イラストで、顔幅が整う理由を見せる。",d:"「顔の大きさは骨格だから仕方ない」という思い込みに、頭蓋骨の立体イラストで答える38秒のリール。エラ・むくみ・頬骨の位置を示し、施術前と後の変化まで一続きで見せました。"},
@@ -649,6 +649,7 @@ const works=[
  {id:"Drn8smpYTE0",v:1,cat:"モーション",t:"ポップアート告知CM",s:"鮮やかな配色と大胆な文字で、告知を印象に残す。",d:"予約再開という大切なお知らせを短時間で届けるため、大胆な文字と鮮やかな配色で目を引く構成に。店名・内容・日付を大事な順に見せています。"},
  {id:"myFZDLKI1Mg",v:1,cat:"解説・対話",t:"図解と実写の解説リール",s:"身近な疑問から、専門知識をわかりやすく。",d:"顔の左右差という身近な悩みを入り口に、専門知識を実写・図解・テロップでわかりやすく表現。疑問から理解、そして施術への関心へつなげました。"},
  {id:"okinawa-trip",v:0,src:"media/okinawa-trip.mp4",img:"clips/okinawa-trip.jpg",cat:"旅ムービー",t:"沖縄の旅ムービー",s:"旅の写真と動画を、雑誌のページをめくるような1分に。",d:"スマートフォンで撮った旅の写真と動画を、雑誌の誌面のように組んだ1分の作品。「SEA」の文字の中に海を流し込み、机に広げた写真やページをめくる動きで、思い出を一冊の本のようにまとめました。人物の顔は隠しています。"},
+ {id:"rRynMvQgRX8",v:0,img:"clips/rRynMvQgRX8.jpg",cat:"思い出ムービー",t:"ラムちゃん誕生ムービー",s:"生まれた日から初めての笑顔まで、家族のための歌つき1分45秒。",d:"誕生の瞬間、お兄ちゃんとそっくりな寝顔、お食い初め、たくさんの笑顔。家族の写真と動画に、名前の由来を込めたオリジナルの歌を重ねた思い出ムービーです。ママが大学のバスケットボールで呼ばれていた名前「良夢（らむ）」を、ガラスの文字とボールのパスで描きました。"},
  {id:"5ngwPOzo8Jo",v:0,cat:"ブランド映像",t:"シネマティックCM",s:"光・影・余白でつくる世界観から、ブランドの価値を伝える。",d:"商品の機能を説明するだけでなく、映像の質感からブランドの価値を感じてもらうコンセプトCM。情報を絞り、静けさと緊張感を演出しました。"}
 ];
 const playIcon='<span class="play"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor"/></svg><b>音つきで見る</b></span><i class="pv" aria-hidden="true"></i>';
